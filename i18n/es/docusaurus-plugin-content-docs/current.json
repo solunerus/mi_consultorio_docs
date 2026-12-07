@@ -96,7 +96,7 @@
     "description": "The generated-index page title for category 'Administración' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Administración.link.generated-index.description": {
-    "message": "Cuentas de usuario, perfiles y permisos, bitácora y sincronización del calendario. Para quien administra el sistema.",
+    "message": "Usuarios, perfiles y bitácora. Para quien administra el sistema.",
     "description": "The generated-index page description for category 'Administración' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Impresos": {
@@ -108,7 +108,7 @@
     "description": "The generated-index page title for category 'Impresos' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Impresos.link.generated-index.description": {
-    "message": "Los documentos en PDF que genera el sistema: receta, consulta, historial, cartilla de vacunación y órdenes de estudios.",
+    "message": "Receta, consulta, historial, cartilla, órdenes y corte de caja.",
     "description": "The generated-index page description for category 'Impresos' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Ayuda": {
@@ -120,7 +120,7 @@
     "description": "The generated-index page title for category 'Ayuda' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Ayuda.link.generated-index.description": {
-    "message": "Respuestas a las dudas más comunes, soluciones a los problemas frecuentes y un glosario con las palabras del sistema.",
+    "message": "Qué hacer ante un problema y un glosario con las palabras del sistema.",
     "description": "The generated-index page description for category 'Ayuda' in sidebar 'manualSidebar'"
   }
 }

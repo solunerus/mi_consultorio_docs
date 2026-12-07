@@ -1,11 +1,11 @@
 {
   "label": "Ayuda",
-  "position": 12,
+  "position": 13,
   "collapsed": true,
   "link": {
     "type": "generated-index",
     "title": "Ayuda",
-    "description": "Respuestas a las dudas más comunes, soluciones a los problemas frecuentes y un glosario con las palabras del sistema.",
+    "description": "Qué hacer ante un problema y un glosario con las palabras del sistema.",
     "slug": "/ayuda"
   }
 }

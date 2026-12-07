@@ -27,7 +27,7 @@ const FeatureList = [
     alt: 'Agenda del día con las citas y los doctores disponibles',
     to: '/agenda',
     description:
-      'Citas de hoy y de la semana, citas por confirmar y el horario de cada doctor.',
+      'Citas de hoy y de la semana, citas por confirmar y qué doctor está disponible.',
   },
   {
     title: 'Documentos impresos',
@@ -35,7 +35,7 @@ const FeatureList = [
     alt: 'Receta del paciente en formato PDF',
     to: '/impresos',
     description:
-      'Receta, consulta, historial, cartilla de vacunación y órdenes en PDF, listos para imprimir.',
+      'Receta, consulta, historial, cartilla, órdenes y corte de caja en PDF, listos para imprimir.',
   },
   {
     title: 'Catálogos',

@@ -132,12 +132,12 @@ const config = {
               {label: 'Pacientes', to: '/pacientes'},
               {label: 'Consulta', to: '/consulta'},
               {label: 'Agenda', to: '/agenda'},
+              {label: 'Caja', to: '/caja'},
             ],
           },
           {
             title: 'Ayuda',
             items: [
-              {label: 'Preguntas frecuentes', to: '/ayuda/preguntas-frecuentes'},
               {label: 'Solución de problemas', to: '/ayuda/solucion-de-problemas'},
               {label: 'Glosario', to: '/ayuda/glosario'},
             ],

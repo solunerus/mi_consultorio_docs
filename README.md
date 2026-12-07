@@ -33,11 +33,12 @@ docs/
 ├── 04-consulta/                  Nueva consulta e historia clínica
 ├── 05-expediente/                Vacunas, hospitalizaciones y órdenes
 ├── 06-agenda/                    Hoy, Semana, Por confirmar, citas, sobrecupo, liberar
+├── 07-caja/                      Cobros y corte de caja (una sola página)
 ├── 07-visitas-de-representantes/ Visitas de laboratorios (una sola página)
 ├── 08-catalogos/                 Empresa, doctores, medicamentos, diagnósticos…
-├── 09-administracion/            Usuarios, perfiles, bitácora, sincronización
+├── 09-administracion/            Usuarios, perfiles, bitácora
 ├── 10-impresos/                  Documentos en PDF
-└── 11-ayuda/                     Preguntas frecuentes, problemas comunes, glosario
+└── 11-ayuda/                     Solución de problemas y glosario
 ```
 
 - **La portada** (ruta `/`) está en `src/pages/index.js`; sus tarjetas salen de `src/components/HomepageFeatures/` y sus imágenes de `static/img/inicio/`. Cita a Soluciones Nerus, igual que el encabezado y el pie de página (`docusaurus.config.js`). Las tarjetas de cada sección usan `src/theme/DocCard/`, que muestra las páginas que contiene cada una.
@@ -64,22 +65,21 @@ docs/
 
 ## Guía de estilo
 
-Cada página sigue el mismo orden: **para qué sirve**, **cómo llegar**, **permiso necesario**, **los pasos** y las **notas**.
+El manual es para el personal del consultorio, sin conocimientos técnicos: explica **cómo se usa** cada pantalla, nunca cómo está hecha. Solo lo importante.
 
-- Se habla de **tú**, con verbos en imperativo (*«Haz clic en…»*), y con frases cortas.
-- Los **botones, pestañas y campos** van en **negrita**, tal como se ven en pantalla. Los mensajes del sistema, en *cursiva* y entre «comillas».
-- Las rutas del menú se escriben con ▸: **Operación ▸ Pacientes**.
-- Un campo obligatorio lleva asterisco escapado: `**Nombre\***`.
-- Los avisos usan recuadros con el título entre corchetes: `:::tip[Consejo]`, `:::info[Para saber]`, `:::warning[Cuidado]`.
-- Cada captura lleva un texto alternativo y, abajo, un pie en cursiva:
+Cada página lleva, en este orden: una línea de para qué sirve (con la ruta del menú), **Quién puede hacerlo**, los pasos numerados y, si hace falta, un aviso corto.
+
+- Se habla de **tú**, con verbos en imperativo y frases cortas.
+- Los **botones, pestañas y campos** van en **negrita**, tal como se ven en pantalla. Las rutas del menú, con ▸: **Operación ▸ Caja**.
+- Pocos recuadros, con el título entre corchetes: `:::tip[Título]`, `:::info[Título]`, `:::warning[Título]`.
+- Cada captura lleva texto alternativo y un pie corto entre comillas. El manual la enmarca, la centra y permite ampliarla con un clic (`src/components/Captura/`):
 
   ```md
-  ![Descripción de lo que se ve](./img/archivo.png)
-  *Pie de la captura.*
+  ![Descripción de lo que se ve](./img/archivo.png "Pie de la captura")
   ```
 
 - No se usa `{`, `}` ni `<` en el texto corrido (Docusaurus los toma como código).
-- **No se nombra el calendario externo por su nombre**: se dice «el calendario de la secretaria».
+- **No se nombra el calendario externo**: se dice «el calendario de la secretaria».
 
 ## Las capturas
 

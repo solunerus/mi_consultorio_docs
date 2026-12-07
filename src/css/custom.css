@@ -29,21 +29,12 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
-/* Capturas de pantalla: bordes suaves y sombra para separarlas del texto. */
-.markdown img {
-  display: block;
-  margin: 1.25rem auto;
-  max-width: 100%;
-  height: auto;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-}
+/* Capturas: el diseño está en src/components/Captura. */
 
-/* Pie de cada captura: el texto en cursiva que sigue a la imagen. */
-.markdown img + em {
+/* Pie escrito en cursiva debajo de la imagen (páginas que aún no usan el pie entre comillas). */
+.markdown .captura + em {
   display: block;
-  margin-top: -0.5rem;
+  margin-top: -1.5rem;
   margin-bottom: 1.5rem;
   text-align: center;
   font-size: 0.9rem;

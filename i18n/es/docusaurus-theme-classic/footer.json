@@ -35,9 +35,9 @@
     "message": "Agenda",
     "description": "The label of footer link with label=Agenda linking to /agenda"
   },
-  "link.item.label.Preguntas frecuentes": {
-    "message": "Preguntas frecuentes",
-    "description": "The label of footer link with label=Preguntas frecuentes linking to /ayuda/preguntas-frecuentes"
+  "link.item.label.Caja": {
+    "message": "Caja",
+    "description": "The label of footer link with label=Caja linking to /caja"
   },
   "link.item.label.Solución de problemas": {
     "message": "Solución de problemas",
