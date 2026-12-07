@@ -1,0 +1,28 @@
+{
+  "id": "inicio/tablero",
+  "title": "El tablero de inicio",
+  "description": "Qué muestra el tablero (Dashboard) y cómo usarlo para ver el día del consultorio de un vistazo.",
+  "source": "@site/docs/02-inicio/tablero.md",
+  "sourceDirName": "02-inicio",
+  "slug": "/inicio/tablero",
+  "permalink": "/inicio/tablero",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "El tablero de inicio",
+    "description": "Qué muestra el tablero (Dashboard) y cómo usarlo para ver el día del consultorio de un vistazo."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Inicio",
+    "permalink": "/inicio"
+  },
+  "next": {
+    "title": "Pacientes",
+    "permalink": "/pacientes"
+  }
+}

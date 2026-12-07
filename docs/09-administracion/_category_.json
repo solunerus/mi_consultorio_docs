@@ -1,0 +1,11 @@
+{
+  "label": "Administración",
+  "position": 10,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Administración",
+    "description": "Cuentas de usuario, perfiles y permisos, bitácora y sincronización del calendario. Para quien administra el sistema.",
+    "slug": "/administracion"
+  }
+}

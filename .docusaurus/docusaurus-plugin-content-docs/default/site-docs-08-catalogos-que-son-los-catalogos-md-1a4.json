@@ -1,0 +1,28 @@
+{
+  "id": "catalogos/que-son-los-catalogos",
+  "title": "Qué son los catálogos",
+  "description": "Para qué sirven los catálogos, cómo se manejan y cuál alimenta a cada pantalla.",
+  "source": "@site/docs/08-catalogos/que-son-los-catalogos.md",
+  "sourceDirName": "08-catalogos",
+  "slug": "/catalogos/que-son-los-catalogos",
+  "permalink": "/catalogos/que-son-los-catalogos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Qué son los catálogos",
+    "description": "Para qué sirven los catálogos, cómo se manejan y cuál alimenta a cada pantalla."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Catálogos",
+    "permalink": "/catalogos"
+  },
+  "next": {
+    "title": "Empresa",
+    "permalink": "/catalogos/empresa"
+  }
+}

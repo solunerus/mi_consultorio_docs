@@ -1,0 +1,28 @@
+{
+  "id": "pacientes/resumen-del-paciente",
+  "title": "El resumen del paciente",
+  "description": "La pantalla central del sistema, con la ficha del paciente, sus opciones y el historial de consultas.",
+  "source": "@site/docs/03-pacientes/resumen-del-paciente.md",
+  "sourceDirName": "03-pacientes",
+  "slug": "/pacientes/resumen-del-paciente",
+  "permalink": "/pacientes/resumen-del-paciente",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "El resumen del paciente",
+    "description": "La pantalla central del sistema, con la ficha del paciente, sus opciones y el historial de consultas."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Registrar un paciente",
+    "permalink": "/pacientes/nuevo-paciente"
+  },
+  "next": {
+    "title": "Editar e inactivar un paciente",
+    "permalink": "/pacientes/editar-e-inactivar"
+  }
+}

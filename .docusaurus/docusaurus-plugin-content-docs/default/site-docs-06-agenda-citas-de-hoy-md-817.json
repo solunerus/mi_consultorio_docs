@@ -1,0 +1,28 @@
+{
+  "id": "agenda/citas-de-hoy",
+  "title": "Citas de hoy",
+  "description": "La pestaña Hoy de la Agenda: doctores, estados de las citas y cómo buscarlas.",
+  "source": "@site/docs/06-agenda/citas-de-hoy.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/citas-de-hoy",
+  "permalink": "/agenda/citas-de-hoy",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Citas de hoy",
+    "description": "La pestaña Hoy de la Agenda: doctores, estados de las citas y cómo buscarlas."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Conocer la Agenda",
+    "permalink": "/agenda/conocer-la-agenda"
+  },
+  "next": {
+    "title": "Citas de la semana",
+    "permalink": "/agenda/semana"
+  }
+}

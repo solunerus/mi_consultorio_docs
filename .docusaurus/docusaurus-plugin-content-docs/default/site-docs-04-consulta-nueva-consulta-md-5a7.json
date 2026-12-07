@@ -1,0 +1,28 @@
+{
+  "id": "consulta/nueva-consulta",
+  "title": "Nueva consulta",
+  "description": "Cómo registrar una consulta en tres partes (consulta, receta y cierre) y dejar la próxima cita.",
+  "source": "@site/docs/04-consulta/nueva-consulta.md",
+  "sourceDirName": "04-consulta",
+  "slug": "/consulta/nueva-consulta",
+  "permalink": "/consulta/nueva-consulta",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Nueva consulta",
+    "description": "Cómo registrar una consulta en tres partes (consulta, receta y cierre) y dejar la próxima cita."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Consulta",
+    "permalink": "/consulta"
+  },
+  "next": {
+    "title": "Historia clínica",
+    "permalink": "/consulta/historia-clinica"
+  }
+}

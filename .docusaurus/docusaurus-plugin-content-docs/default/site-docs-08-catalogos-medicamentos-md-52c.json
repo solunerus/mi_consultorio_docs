@@ -1,0 +1,28 @@
+{
+  "id": "catalogos/medicamentos",
+  "title": "Medicamentos",
+  "description": "El catálogo de medicamentos con sus presentaciones y dosis, que alimenta la receta.",
+  "source": "@site/docs/08-catalogos/medicamentos.md",
+  "sourceDirName": "08-catalogos",
+  "slug": "/catalogos/medicamentos",
+  "permalink": "/catalogos/medicamentos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Medicamentos",
+    "description": "El catálogo de medicamentos con sus presentaciones y dosis, que alimenta la receta."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Doctores",
+    "permalink": "/catalogos/doctores"
+  },
+  "next": {
+    "title": "Diagnósticos",
+    "permalink": "/catalogos/diagnosticos"
+  }
+}

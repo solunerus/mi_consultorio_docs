@@ -1,0 +1,30 @@
+{
+  "title": {
+    "message": "MiConsultorio · Manual",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "MiConsultorio",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Manual": {
+    "message": "Manual",
+    "description": "Navbar item with label Manual"
+  },
+  "item.label.Primeros pasos": {
+    "message": "Primeros pasos",
+    "description": "Navbar item with label Primeros pasos"
+  },
+  "item.label.Agenda": {
+    "message": "Agenda",
+    "description": "Navbar item with label Agenda"
+  },
+  "item.label.Ayuda": {
+    "message": "Ayuda",
+    "description": "Navbar item with label Ayuda"
+  },
+  "item.label.Soluciones Nerus": {
+    "message": "Soluciones Nerus",
+    "description": "Navbar item with label Soluciones Nerus"
+  }
+}

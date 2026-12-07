@@ -1,0 +1,28 @@
+{
+  "id": "catalogos/vacunas",
+  "title": "Vacunas",
+  "description": "El catálogo del esquema de vacunación: dosis, edad, enfermedades que previene y reacciones.",
+  "source": "@site/docs/08-catalogos/vacunas.md",
+  "sourceDirName": "08-catalogos",
+  "slug": "/catalogos/vacunas",
+  "permalink": "/catalogos/vacunas",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Vacunas",
+    "description": "El catálogo del esquema de vacunación: dosis, edad, enfermedades que previene y reacciones."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Diagnósticos",
+    "permalink": "/catalogos/diagnosticos"
+  },
+  "next": {
+    "title": "Percentiles y ponderador",
+    "permalink": "/catalogos/percentiles-y-ponderador"
+  }
+}

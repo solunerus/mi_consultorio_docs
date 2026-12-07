@@ -1,0 +1,273 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "administracion/bitacora",
+              "path": "/administracion/bitacora",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "administracion/perfiles",
+              "path": "/administracion/perfiles",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "administracion/sincronizacion",
+              "path": "/administracion/sincronizacion",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "administracion/usuarios",
+              "path": "/administracion/usuarios",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/cambiar-o-cancelar-una-cita",
+              "path": "/agenda/cambiar-o-cancelar-una-cita",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/citas-de-hoy",
+              "path": "/agenda/citas-de-hoy",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/conocer-la-agenda",
+              "path": "/agenda/conocer-la-agenda",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/nueva-cita",
+              "path": "/agenda/nueva-cita",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/paciente-llega-y-pasa-a-consulta",
+              "path": "/agenda/paciente-llega-y-pasa-a-consulta",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/por-confirmar",
+              "path": "/agenda/por-confirmar",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "agenda/semana",
+              "path": "/agenda/semana",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "ayuda/glosario",
+              "path": "/ayuda/glosario",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "ayuda/preguntas-frecuentes",
+              "path": "/ayuda/preguntas-frecuentes",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "ayuda/solucion-de-problemas",
+              "path": "/ayuda/solucion-de-problemas",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/diagnosticos",
+              "path": "/catalogos/diagnosticos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/doctores",
+              "path": "/catalogos/doctores",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/empresa",
+              "path": "/catalogos/empresa",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/medicamentos",
+              "path": "/catalogos/medicamentos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/otros-catalogos",
+              "path": "/catalogos/otros-catalogos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/percentiles-y-ponderador",
+              "path": "/catalogos/percentiles-y-ponderador",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/que-son-los-catalogos",
+              "path": "/catalogos/que-son-los-catalogos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "catalogos/vacunas",
+              "path": "/catalogos/vacunas",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "consulta/historia-clinica",
+              "path": "/consulta/historia-clinica",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "consulta/nueva-consulta",
+              "path": "/consulta/nueva-consulta",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "expediente/cartilla-de-vacunacion",
+              "path": "/expediente/cartilla-de-vacunacion",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "expediente/hospitalizaciones",
+              "path": "/expediente/hospitalizaciones",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "expediente/ordenes",
+              "path": "/expediente/ordenes",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "impresos/imprimir-documentos",
+              "path": "/impresos/imprimir-documentos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "inicio/tablero",
+              "path": "/inicio/tablero",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/bienvenida",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "pacientes/buscar-paciente",
+              "path": "/pacientes/buscar-paciente",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "pacientes/editar-e-inactivar",
+              "path": "/pacientes/editar-e-inactivar",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "pacientes/nuevo-paciente",
+              "path": "/pacientes/nuevo-paciente",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "pacientes/resumen-del-paciente",
+              "path": "/pacientes/resumen-del-paciente",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "primeros-pasos/conocer-la-pantalla",
+              "path": "/primeros-pasos/conocer-la-pantalla",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "primeros-pasos/iniciar-sesion",
+              "path": "/primeros-pasos/iniciar-sesion",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "primeros-pasos/perfiles-y-permisos",
+              "path": "/primeros-pasos/perfiles-y-permisos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "primeros-pasos/tu-cuenta",
+              "path": "/primeros-pasos/tu-cuenta",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "visitas-de-representantes/index",
+              "path": "/visitas-de-representantes/",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/primeros-pasos",
+              "path": "/primeros-pasos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/inicio",
+              "path": "/inicio",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/pacientes",
+              "path": "/pacientes",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/consulta",
+              "path": "/consulta",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/expediente",
+              "path": "/expediente",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/agenda",
+              "path": "/agenda",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/catalogos",
+              "path": "/catalogos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/administracion",
+              "path": "/administracion",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/impresos",
+              "path": "/impresos",
+              "sidebar": "manualSidebar"
+            },
+            {
+              "id": "/ayuda",
+              "path": "/ayuda",
+              "sidebar": "manualSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "manualSidebar": {
+              "link": {
+                "path": "/bienvenida",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

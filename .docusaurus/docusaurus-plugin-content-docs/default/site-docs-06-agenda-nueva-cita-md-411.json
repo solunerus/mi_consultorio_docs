@@ -1,0 +1,28 @@
+{
+  "id": "agenda/nueva-cita",
+  "title": "Nueva cita",
+  "description": "Agendar una cita directo, por ejemplo cuando el paciente llama por teléfono.",
+  "source": "@site/docs/06-agenda/nueva-cita.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/nueva-cita",
+  "permalink": "/agenda/nueva-cita",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Nueva cita",
+    "description": "Agendar una cita directo, por ejemplo cuando el paciente llama por teléfono."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Por confirmar",
+    "permalink": "/agenda/por-confirmar"
+  },
+  "next": {
+    "title": "Cambiar o cancelar una cita",
+    "permalink": "/agenda/cambiar-o-cancelar-una-cita"
+  }
+}

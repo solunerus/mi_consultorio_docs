@@ -1,0 +1,124 @@
+/**
+ * Estilos globales del manual.
+ * Los colores siguen a los de la aplicación: azul para lo que se escoge y naranja para la acción principal.
+ */
+
+:root {
+  --ifm-color-primary: #1d4ed8;
+  --ifm-color-primary-dark: #1a46c3;
+  --ifm-color-primary-darker: #1943b8;
+  --ifm-color-primary-darkest: #143896;
+  --ifm-color-primary-light: #2f5fe6;
+  --ifm-color-primary-lighter: #3b69ea;
+  --ifm-color-primary-lightest: #6188f0;
+  --ifm-font-size-base: 106%;
+  --ifm-line-height-base: 1.7;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --manual-acento: #ff6a00;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #7da2ff;
+  --ifm-color-primary-dark: #5b8aff;
+  --ifm-color-primary-darker: #4a7dff;
+  --ifm-color-primary-darkest: #1f5cff;
+  --ifm-color-primary-light: #9fbcff;
+  --ifm-color-primary-lighter: #b0c8ff;
+  --ifm-color-primary-lightest: #d3e0ff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Capturas de pantalla: bordes suaves y sombra para separarlas del texto. */
+.markdown img {
+  display: block;
+  margin: 1.25rem auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Pie de cada captura: el texto en cursiva que sigue a la imagen. */
+.markdown img + em {
+  display: block;
+  margin-top: -0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Nombres de botones y pantallas, para que se distingan en los pasos. */
+.markdown kbd,
+.markdown strong.boton {
+  border-radius: 6px;
+}
+
+/* Pasos numerados con más aire. */
+.markdown ol > li {
+  margin-bottom: 0.4rem;
+}
+
+/* Tablas con encabezado marcado. */
+.markdown table thead tr {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+/* Página de bienvenida: tarjetas de acceso rápido. */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.tarjetas > a {
+  display: block;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.tarjetas > a:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.15);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.tarjetas strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--ifm-color-primary);
+}
+
+/* Logo de la portada: sin borde de captura y según el tema claro u oscuro. */
+.portada-logo {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 1rem;
+}
+
+.portada-logo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.portada-logo img.portada-logo-oscuro {
+  display: none;
+}
+
+[data-theme='dark'] .portada-logo img.portada-logo-claro {
+  display: none;
+}
+
+[data-theme='dark'] .portada-logo img.portada-logo-oscuro {
+  display: block;
+}

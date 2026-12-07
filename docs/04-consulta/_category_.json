@@ -1,0 +1,11 @@
+{
+  "label": "Consulta",
+  "position": 5,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Consulta",
+    "description": "Atender una consulta paso a paso y revisar la historia clínica del paciente.",
+    "slug": "/consulta"
+  }
+}

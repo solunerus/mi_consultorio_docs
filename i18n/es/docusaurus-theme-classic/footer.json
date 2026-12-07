@@ -1,0 +1,70 @@
+{
+  "link.title.Empezar": {
+    "message": "Empezar",
+    "description": "The title of the footer links column with title=Empezar in the footer"
+  },
+  "link.title.Uso diario": {
+    "message": "Uso diario",
+    "description": "The title of the footer links column with title=Uso diario in the footer"
+  },
+  "link.title.Ayuda": {
+    "message": "Ayuda",
+    "description": "The title of the footer links column with title=Ayuda in the footer"
+  },
+  "link.item.label.Bienvenida": {
+    "message": "Bienvenida",
+    "description": "The label of footer link with label=Bienvenida linking to /bienvenida"
+  },
+  "link.item.label.Iniciar sesión": {
+    "message": "Iniciar sesión",
+    "description": "The label of footer link with label=Iniciar sesión linking to /primeros-pasos/iniciar-sesion"
+  },
+  "link.item.label.Conocer la pantalla": {
+    "message": "Conocer la pantalla",
+    "description": "The label of footer link with label=Conocer la pantalla linking to /primeros-pasos/conocer-la-pantalla"
+  },
+  "link.item.label.Pacientes": {
+    "message": "Pacientes",
+    "description": "The label of footer link with label=Pacientes linking to /pacientes"
+  },
+  "link.item.label.Consulta": {
+    "message": "Consulta",
+    "description": "The label of footer link with label=Consulta linking to /consulta"
+  },
+  "link.item.label.Agenda": {
+    "message": "Agenda",
+    "description": "The label of footer link with label=Agenda linking to /agenda"
+  },
+  "link.item.label.Preguntas frecuentes": {
+    "message": "Preguntas frecuentes",
+    "description": "The label of footer link with label=Preguntas frecuentes linking to /ayuda/preguntas-frecuentes"
+  },
+  "link.item.label.Solución de problemas": {
+    "message": "Solución de problemas",
+    "description": "The label of footer link with label=Solución de problemas linking to /ayuda/solucion-de-problemas"
+  },
+  "link.item.label.Glosario": {
+    "message": "Glosario",
+    "description": "The label of footer link with label=Glosario linking to /ayuda/glosario"
+  },
+  "copyright": {
+    "message": "Manual de usuario de MiConsultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © 2026 Soluciones Nerus. Hecho con Docusaurus.",
+    "description": "The footer copyright"
+  },
+  "link.title.Soluciones Nerus": {
+    "message": "Soluciones Nerus",
+    "description": "The title of the footer links column with title=Soluciones Nerus in the footer"
+  },
+  "link.item.label.Sitio web": {
+    "message": "Sitio web",
+    "description": "The label of footer link with label=Sitio web linking to https://www.nerus.com.mx"
+  },
+  "link.item.label.X": {
+    "message": "X",
+    "description": "The label of footer link with label=X linking to https://x.com/NerusMX"
+  },
+  "link.item.label.Facebook": {
+    "message": "Facebook",
+    "description": "The label of footer link with label=Facebook linking to https://www.facebook.com/nerus.mexico"
+  }
+}

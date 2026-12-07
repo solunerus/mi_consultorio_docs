@@ -1,0 +1,28 @@
+{
+  "id": "agenda/paciente-llega-y-pasa-a-consulta",
+  "title": "El paciente llega y pasa a consulta",
+  "description": "Marcar que el paciente llegó, pasarlo con un doctor, marcar que no asistió y liberar al doctor.",
+  "source": "@site/docs/06-agenda/paciente-llega-y-pasa-a-consulta.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/paciente-llega-y-pasa-a-consulta",
+  "permalink": "/agenda/paciente-llega-y-pasa-a-consulta",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7,
+    "title": "El paciente llega y pasa a consulta",
+    "description": "Marcar que el paciente llegó, pasarlo con un doctor, marcar que no asistió y liberar al doctor."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Cambiar o cancelar una cita",
+    "permalink": "/agenda/cambiar-o-cancelar-una-cita"
+  },
+  "next": {
+    "title": "Visitas de representantes",
+    "permalink": "/visitas-de-representantes/"
+  }
+}

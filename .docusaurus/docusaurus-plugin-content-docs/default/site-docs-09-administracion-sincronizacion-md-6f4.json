@@ -1,0 +1,28 @@
+{
+  "id": "administracion/sincronizacion",
+  "title": "Sincronización con el calendario",
+  "description": "Qué es la sincronización con el calendario de la secretaria y qué mirar si algo no coincide.",
+  "source": "@site/docs/09-administracion/sincronizacion.md",
+  "sourceDirName": "09-administracion",
+  "slug": "/administracion/sincronizacion",
+  "permalink": "/administracion/sincronizacion",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Sincronización con el calendario",
+    "description": "Qué es la sincronización con el calendario de la secretaria y qué mirar si algo no coincide."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Bitácora",
+    "permalink": "/administracion/bitacora"
+  },
+  "next": {
+    "title": "Impresos",
+    "permalink": "/impresos"
+  }
+}

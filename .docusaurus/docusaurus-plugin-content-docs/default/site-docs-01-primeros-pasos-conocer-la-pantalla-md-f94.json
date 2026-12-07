@@ -1,0 +1,28 @@
+{
+  "id": "primeros-pasos/conocer-la-pantalla",
+  "title": "Conocer la pantalla",
+  "description": "El menú lateral, el encabezado, las citas próximas de la campana y el modo claro u oscuro.",
+  "source": "@site/docs/01-primeros-pasos/conocer-la-pantalla.md",
+  "sourceDirName": "01-primeros-pasos",
+  "slug": "/primeros-pasos/conocer-la-pantalla",
+  "permalink": "/primeros-pasos/conocer-la-pantalla",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Conocer la pantalla",
+    "description": "El menú lateral, el encabezado, las citas próximas de la campana y el modo claro u oscuro."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Iniciar sesión",
+    "permalink": "/primeros-pasos/iniciar-sesion"
+  },
+  "next": {
+    "title": "Tu cuenta",
+    "permalink": "/primeros-pasos/tu-cuenta"
+  }
+}

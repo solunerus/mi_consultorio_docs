@@ -1,0 +1,267 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/search-822": {
+    "__comp": "__comp---theme-search-page-1-a-4-d6f",
+    "__context": {
+      "plugin": "plugin---search-138-688"
+    }
+  },
+  "/-2e1": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---a-74-9d6"
+    },
+    "config": "config---5-e-9-4f3"
+  },
+  "/-b1c": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---aba-d70"
+    }
+  },
+  "/-5f7": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---22-d-307"
+  },
+  "/-3a0": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/administracion-1b8": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---administracion-662-c95"
+  },
+  "/administracion/bitacora-f08": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---administracion-bitacorae-0-a-9d9"
+  },
+  "/administracion/perfiles-a05": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---administracion-perfilesfe-8-c73"
+  },
+  "/administracion/sincronizacion-ce5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---administracion-sincronizacion-6-f-4-a69"
+  },
+  "/administracion/usuarios-e13": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---administracion-usuariosa-05-cbb"
+  },
+  "/agenda-048": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---agendaf-4-e-ffb"
+  },
+  "/agenda/cambiar-o-cancelar-una-cita-284": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-cambiar-o-cancelar-una-citaed-9-8aa"
+  },
+  "/agenda/citas-de-hoy-b8c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-citas-de-hoy-817-c8f"
+  },
+  "/agenda/conocer-la-agenda-270": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-conocer-la-agenda-349-fda"
+  },
+  "/agenda/nueva-cita-c7b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-nueva-cita-411-2c0"
+  },
+  "/agenda/paciente-llega-y-pasa-a-consulta-a9e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-paciente-llega-y-pasa-a-consultaf-04-529"
+  },
+  "/agenda/por-confirmar-b71": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-por-confirmar-067-869"
+  },
+  "/agenda/semana-f6b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---agenda-semana-30-e-712"
+  },
+  "/ayuda-4b5": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---ayuda-1-c-3-283"
+  },
+  "/ayuda/glosario-cfe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ayuda-glosario-38-e-db3"
+  },
+  "/ayuda/preguntas-frecuentes-a01": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ayuda-preguntas-frecuentes-748-4e3"
+  },
+  "/ayuda/solucion-de-problemas-8d2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ayuda-solucion-de-problemasc-01-d21"
+  },
+  "/bienvenida-6f5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---bienvenida-0-e-3-ef1"
+  },
+  "/catalogos-c3f": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---catalogosd-4-a-fb4"
+  },
+  "/catalogos/diagnosticos-e86": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-diagnosticos-661-846"
+  },
+  "/catalogos/doctores-e7c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-doctoresda-4-7d0"
+  },
+  "/catalogos/empresa-41f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-empresae-04-ec5"
+  },
+  "/catalogos/medicamentos-042": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-medicamentos-52-c-55c"
+  },
+  "/catalogos/otros-catalogos-14c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-otros-catalogosac-5-9d2"
+  },
+  "/catalogos/percentiles-y-ponderador-c54": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-percentiles-y-ponderador-13-a-fad"
+  },
+  "/catalogos/que-son-los-catalogos-195": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-que-son-los-catalogos-1-a-4-e29"
+  },
+  "/catalogos/vacunas-c3f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---catalogos-vacunas-2-ed-a18"
+  },
+  "/consulta-9d7": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---consulta-99-d-6be"
+  },
+  "/consulta/historia-clinica-121": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---consulta-historia-clinica-402-b63"
+  },
+  "/consulta/nueva-consulta-948": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---consulta-nueva-consulta-5-a-7-121"
+  },
+  "/expediente-3cd": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---expedientec-6-f-e7c"
+  },
+  "/expediente/cartilla-de-vacunacion-401": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---expediente-cartilla-de-vacunacion-12-a-605"
+  },
+  "/expediente/hospitalizaciones-5f8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---expediente-hospitalizacionesf-3-d-459"
+  },
+  "/expediente/ordenes-9fe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---expediente-ordenes-419-12f"
+  },
+  "/impresos-955": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---impresos-1-a-8-621"
+  },
+  "/impresos/imprimir-documentos-69f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---impresos-imprimir-documentosd-0-c-5aa"
+  },
+  "/inicio-c65": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---iniciod-96-a54"
+  },
+  "/inicio/tablero-a9e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---inicio-tablerofd-0-c89"
+  },
+  "/pacientes-a1a": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---pacientesb-95-d72"
+  },
+  "/pacientes/buscar-paciente-b66": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---pacientes-buscar-paciente-1-d-6-9f7"
+  },
+  "/pacientes/editar-e-inactivar-4d9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---pacientes-editar-e-inactivar-7-d-3-63d"
+  },
+  "/pacientes/nuevo-paciente-c46": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---pacientes-nuevo-paciente-169-726"
+  },
+  "/pacientes/resumen-del-paciente-de1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---pacientes-resumen-del-paciente-34-e-088"
+  },
+  "/primeros-pasos-5bd": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---primeros-pasos-321-c3e"
+  },
+  "/primeros-pasos/conocer-la-pantalla-250": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---primeros-pasos-conocer-la-pantallaf-94-3d2"
+  },
+  "/primeros-pasos/iniciar-sesion-45e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---primeros-pasos-iniciar-sesion-749-847"
+  },
+  "/primeros-pasos/perfiles-y-permisos-825": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---primeros-pasos-perfiles-y-permisosabe-bdd"
+  },
+  "/primeros-pasos/tu-cuenta-d30": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---primeros-pasos-tu-cuenta-01-a-382"
+  },
+  "/visitas-de-representantes/-529": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---visitas-de-representantes-638-fe4"
+  }
+}

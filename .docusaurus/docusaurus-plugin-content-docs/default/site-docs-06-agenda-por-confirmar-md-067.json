@@ -1,0 +1,28 @@
+{
+  "id": "agenda/por-confirmar",
+  "title": "Por confirmar",
+  "description": "Ponerle día y hora a las citas que el doctor sugirió, con la pantalla Escoger hora.",
+  "source": "@site/docs/06-agenda/por-confirmar.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/por-confirmar",
+  "permalink": "/agenda/por-confirmar",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Por confirmar",
+    "description": "Ponerle día y hora a las citas que el doctor sugirió, con la pantalla Escoger hora."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Citas de la semana",
+    "permalink": "/agenda/semana"
+  },
+  "next": {
+    "title": "Nueva cita",
+    "permalink": "/agenda/nueva-cita"
+  }
+}

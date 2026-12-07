@@ -1,0 +1,28 @@
+{
+  "id": "agenda/conocer-la-agenda",
+  "title": "Conocer la Agenda",
+  "description": "Cómo funciona la Agenda, el recorrido de una cita y qué hace cada pestaña.",
+  "source": "@site/docs/06-agenda/conocer-la-agenda.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/conocer-la-agenda",
+  "permalink": "/agenda/conocer-la-agenda",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Conocer la Agenda",
+    "description": "Cómo funciona la Agenda, el recorrido de una cita y qué hace cada pestaña."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Agenda",
+    "permalink": "/agenda"
+  },
+  "next": {
+    "title": "Citas de hoy",
+    "permalink": "/agenda/citas-de-hoy"
+  }
+}

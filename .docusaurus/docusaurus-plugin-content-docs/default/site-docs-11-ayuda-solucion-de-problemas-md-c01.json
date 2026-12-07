@@ -1,0 +1,28 @@
+{
+  "id": "ayuda/solucion-de-problemas",
+  "title": "Solución de problemas",
+  "description": "Problemas comunes al usar MiConsultorio, su causa probable y qué hacer.",
+  "source": "@site/docs/11-ayuda/solucion-de-problemas.md",
+  "sourceDirName": "11-ayuda",
+  "slug": "/ayuda/solucion-de-problemas",
+  "permalink": "/ayuda/solucion-de-problemas",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Solución de problemas",
+    "description": "Problemas comunes al usar MiConsultorio, su causa probable y qué hacer."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Preguntas frecuentes",
+    "permalink": "/ayuda/preguntas-frecuentes"
+  },
+  "next": {
+    "title": "Glosario",
+    "permalink": "/ayuda/glosario"
+  }
+}

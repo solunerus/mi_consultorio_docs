@@ -1,0 +1,126 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.manualSidebar.category.Primeros pasos": {
+    "message": "Primeros pasos",
+    "description": "The label for category 'Primeros pasos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Primeros pasos.link.generated-index.title": {
+    "message": "Primeros pasos",
+    "description": "The generated-index page title for category 'Primeros pasos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Primeros pasos.link.generated-index.description": {
+    "message": "Todo lo que necesitas antes de empezar: entrar al sistema, conocer el menú y cuidar tu cuenta.",
+    "description": "The generated-index page description for category 'Primeros pasos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Inicio": {
+    "message": "Inicio",
+    "description": "The label for category 'Inicio' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Inicio.link.generated-index.title": {
+    "message": "Inicio",
+    "description": "The generated-index page title for category 'Inicio' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Inicio.link.generated-index.description": {
+    "message": "El tablero con lo que pasa hoy en el consultorio.",
+    "description": "The generated-index page description for category 'Inicio' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Pacientes": {
+    "message": "Pacientes",
+    "description": "The label for category 'Pacientes' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Pacientes.link.generated-index.title": {
+    "message": "Pacientes",
+    "description": "The generated-index page title for category 'Pacientes' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Pacientes.link.generated-index.description": {
+    "message": "Buscar, registrar y consultar el expediente de un paciente. Desde su resumen se hace todo lo del paciente.",
+    "description": "The generated-index page description for category 'Pacientes' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Consulta": {
+    "message": "Consulta",
+    "description": "The label for category 'Consulta' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Consulta.link.generated-index.title": {
+    "message": "Consulta",
+    "description": "The generated-index page title for category 'Consulta' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Consulta.link.generated-index.description": {
+    "message": "Atender una consulta paso a paso y revisar la historia clínica del paciente.",
+    "description": "The generated-index page description for category 'Consulta' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Expediente del paciente": {
+    "message": "Expediente del paciente",
+    "description": "The label for category 'Expediente del paciente' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Expediente del paciente.link.generated-index.title": {
+    "message": "Expediente del paciente",
+    "description": "The generated-index page title for category 'Expediente del paciente' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Expediente del paciente.link.generated-index.description": {
+    "message": "Vacunas, hospitalizaciones y órdenes de estudios: lo que completa el expediente además de las consultas.",
+    "description": "The generated-index page description for category 'Expediente del paciente' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Agenda": {
+    "message": "Agenda",
+    "description": "The label for category 'Agenda' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Agenda.link.generated-index.title": {
+    "message": "Agenda",
+    "description": "The generated-index page title for category 'Agenda' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Agenda.link.generated-index.description": {
+    "message": "Agendar, confirmar y cambiar citas, y llevar el día del consultorio: quién llegó, quién espera y con quién está.",
+    "description": "The generated-index page description for category 'Agenda' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Catálogos": {
+    "message": "Catálogos",
+    "description": "The label for category 'Catálogos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Catálogos.link.generated-index.title": {
+    "message": "Catálogos",
+    "description": "The generated-index page title for category 'Catálogos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Catálogos.link.generated-index.description": {
+    "message": "Las listas que alimentan al sistema: doctores, medicamentos, diagnósticos, precios, vacunas y más.",
+    "description": "The generated-index page description for category 'Catálogos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Administración": {
+    "message": "Administración",
+    "description": "The label for category 'Administración' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Administración.link.generated-index.title": {
+    "message": "Administración",
+    "description": "The generated-index page title for category 'Administración' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Administración.link.generated-index.description": {
+    "message": "Cuentas de usuario, perfiles y permisos, bitácora y sincronización del calendario. Para quien administra el sistema.",
+    "description": "The generated-index page description for category 'Administración' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Impresos": {
+    "message": "Impresos",
+    "description": "The label for category 'Impresos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Impresos.link.generated-index.title": {
+    "message": "Impresos",
+    "description": "The generated-index page title for category 'Impresos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Impresos.link.generated-index.description": {
+    "message": "Los documentos en PDF que genera el sistema: receta, consulta, historial, cartilla de vacunación y órdenes de estudios.",
+    "description": "The generated-index page description for category 'Impresos' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Ayuda": {
+    "message": "Ayuda",
+    "description": "The label for category 'Ayuda' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Ayuda.link.generated-index.title": {
+    "message": "Ayuda",
+    "description": "The generated-index page title for category 'Ayuda' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.Ayuda.link.generated-index.description": {
+    "message": "Respuestas a las dudas más comunes, soluciones a los problemas frecuentes y un glosario con las palabras del sistema.",
+    "description": "The generated-index page description for category 'Ayuda' in sidebar 'manualSidebar'"
+  }
+}

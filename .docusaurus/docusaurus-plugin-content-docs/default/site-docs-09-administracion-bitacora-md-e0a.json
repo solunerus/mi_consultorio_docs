@@ -1,0 +1,28 @@
+{
+  "id": "administracion/bitacora",
+  "title": "Bitácora",
+  "description": "El registro de lo que se hace en el sistema: quién entró, qué cambió y cuándo.",
+  "source": "@site/docs/09-administracion/bitacora.md",
+  "sourceDirName": "09-administracion",
+  "slug": "/administracion/bitacora",
+  "permalink": "/administracion/bitacora",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Bitácora",
+    "description": "El registro de lo que se hace en el sistema: quién entró, qué cambió y cuándo."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Perfiles y permisos",
+    "permalink": "/administracion/perfiles"
+  },
+  "next": {
+    "title": "Sincronización con el calendario",
+    "permalink": "/administracion/sincronizacion"
+  }
+}

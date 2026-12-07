@@ -1,0 +1,11 @@
+{
+  "label": "Impresos",
+  "position": 11,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Impresos",
+    "description": "Los documentos en PDF que genera el sistema: receta, consulta, historial, cartilla de vacunación y órdenes de estudios.",
+    "slug": "/impresos"
+  }
+}

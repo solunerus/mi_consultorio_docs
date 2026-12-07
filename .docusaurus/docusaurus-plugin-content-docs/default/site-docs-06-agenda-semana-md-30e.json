@@ -1,0 +1,28 @@
+{
+  "id": "agenda/semana",
+  "title": "Citas de la semana",
+  "description": "La pestaña Semana de la Agenda: el total de la semana, el número de citas de cada día y la lista de cada día.",
+  "source": "@site/docs/06-agenda/semana.md",
+  "sourceDirName": "06-agenda",
+  "slug": "/agenda/semana",
+  "permalink": "/agenda/semana",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Citas de la semana",
+    "description": "La pestaña Semana de la Agenda: el total de la semana, el número de citas de cada día y la lista de cada día."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Citas de hoy",
+    "permalink": "/agenda/citas-de-hoy"
+  },
+  "next": {
+    "title": "Por confirmar",
+    "permalink": "/agenda/por-confirmar"
+  }
+}

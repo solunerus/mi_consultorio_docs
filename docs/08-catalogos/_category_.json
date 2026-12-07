@@ -1,0 +1,11 @@
+{
+  "label": "Catálogos",
+  "position": 9,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Catálogos",
+    "description": "Las listas que alimentan al sistema: doctores, medicamentos, diagnósticos, precios, vacunas y más.",
+    "slug": "/catalogos"
+  }
+}

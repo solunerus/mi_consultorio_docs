@@ -1,0 +1,28 @@
+{
+  "id": "catalogos/otros-catalogos",
+  "title": "Otros catálogos",
+  "description": "Precios, tipos de paciente y de visita, hospitales, médicos externos, análisis, representantes e indicaciones.",
+  "source": "@site/docs/08-catalogos/otros-catalogos.md",
+  "sourceDirName": "08-catalogos",
+  "slug": "/catalogos/otros-catalogos",
+  "permalink": "/catalogos/otros-catalogos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Otros catálogos",
+    "description": "Precios, tipos de paciente y de visita, hospitales, médicos externos, análisis, representantes e indicaciones."
+  },
+  "sidebar": "manualSidebar",
+  "previous": {
+    "title": "Percentiles y ponderador",
+    "permalink": "/catalogos/percentiles-y-ponderador"
+  },
+  "next": {
+    "title": "Administración",
+    "permalink": "/administracion"
+  }
+}
