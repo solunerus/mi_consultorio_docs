@@ -36,7 +36,7 @@ docs/
 ├── 07-caja/                      Cobros y corte de caja (una sola página)
 ├── 07-visitas-de-representantes/ Visitas de laboratorios (una sola página)
 ├── 08-catalogos/                 Empresa, doctores, medicamentos, diagnósticos…
-├── 09-administracion/            Usuarios, perfiles, bitácora
+├── 09-administracion/            Usuarios, perfiles, bitácora, calendario de la secretaria
 ├── 10-impresos/                  Documentos en PDF
 └── 11-ayuda/                     Solución de problemas y glosario
 ```
@@ -79,7 +79,8 @@ Cada página lleva, en este orden: una línea de para qué sirve (con la ruta de
   ```
 
 - No se usa `{`, `}` ni `<` en el texto corrido (Docusaurus los toma como código).
-- **No se nombra el calendario externo**: se dice «el calendario de la secretaria».
+- El calendario externo se llama «el calendario de la secretaria». Solo la página que explica cómo configurarlo lo nombra (Easy!Appointments).
+- El repositorio es público: nunca se escriben claves ni la dirección del calendario.
 
 ## Las capturas
 

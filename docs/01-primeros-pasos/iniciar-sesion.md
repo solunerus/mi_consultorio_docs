@@ -8,7 +8,7 @@ description: Entrar al sistema, recuperar la contraseña y crear una cuenta.
 
 ## Entrar
 
-1. Abre la dirección de MiConsultorio en tu navegador.
+1. Abre [miconsultorio.arquoscrm.com](https://miconsultorio.arquoscrm.com) en tu navegador.
 2. Escribe tu **Email** y tu **Contraseña**.
 3. Haz clic en **Iniciar sesión**.
 

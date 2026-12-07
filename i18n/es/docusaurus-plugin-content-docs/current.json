@@ -96,7 +96,7 @@
     "description": "The generated-index page title for category 'Administración' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Administración.link.generated-index.description": {
-    "message": "Usuarios, perfiles y bitácora. Para quien administra el sistema.",
+    "message": "Usuarios, perfiles, bitácora y calendario de la secretaria. Para quien administra el sistema.",
     "description": "The generated-index page description for category 'Administración' in sidebar 'manualSidebar'"
   },
   "sidebar.manualSidebar.category.Impresos": {

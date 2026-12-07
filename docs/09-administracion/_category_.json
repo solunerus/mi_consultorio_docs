@@ -5,7 +5,7 @@
   "link": {
     "type": "generated-index",
     "title": "Administración",
-    "description": "Usuarios, perfiles y bitácora. Para quien administra el sistema.",
+    "description": "Usuarios, perfiles, bitácora y calendario de la secretaria. Para quien administra el sistema.",
     "slug": "/administracion"
   }
 }

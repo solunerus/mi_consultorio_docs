@@ -34,4 +34,4 @@ El botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cu
 Lunes a viernes de 9:00 a 19:00 y sábados de 9:00 a 14:00. Cada cita dura 25 minutos.
 :::
 
-Las citas también aparecen en el calendario de la secretaria. Agenda, cambia y cancela siempre desde MiConsultorio.
+Las citas también aparecen en el [calendario de la secretaria](/administracion/calendario-de-la-secretaria). Agenda, cambia y cancela siempre desde MiConsultorio.
