@@ -6,19 +6,25 @@ description: Las pestañas de la Agenda y los estados de una cita.
 
 # Conocer la Agenda
 
-En la Agenda se dan las citas y se lleva el día del consultorio. Para entrar, dirígete a **Agenda**, en la sección **Operación** del menú.
+En la Agenda se dan las citas y se lleva el día del consultorio: quién viene, quién ya llegó y quién está con el doctor. Para entrar, dirígete a **Agenda**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador.
+
+Está organizada en tres pestañas, cada una para un momento distinto:
+
+![Encabezado de la Agenda con el botón Nueva cita y las pestañas Por confirmar, Hoy y Semana](./img/pestanas.png "Pestañas de la Agenda")
 
 | Pestaña | Para qué sirve |
 |---|---|
 | [**Por confirmar**](./por-confirmar) | Ponerle hora a las citas que el doctor sugirió. |
-| [**Hoy**](./citas-de-hoy) | Ver quién viene, quién espera y quién está en consulta. |
+| [**Hoy**](./citas-de-hoy) | Seguir el día: quién viene, quién espera y quién está en consulta. |
 | [**Semana**](./semana) | Ver cuántas citas hay cada día. |
 
-El botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cuando el paciente llama.
+Además, el botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cuando el paciente llama.
 
 ## Estados de una cita
+
+Cada cita tiene un estado que indica en qué punto va:
 
 | Estado | Qué significa |
 |---|---|
@@ -30,8 +36,14 @@ El botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cu
 | **No asistió** | El paciente no vino. |
 | **Cancelada** | Se dio de baja, con su motivo. |
 
+Así se distingue cada estado en la lista de citas:
+
+![Citas con los estados Agendada, Esperando, En consulta, Atendida, No asistió y Cancelada](./img/estados.png "Estados en la lista")
+
+Las citas **Por confirmar** no aparecen en esa lista, porque tienen su propia pestaña.
+
 :::info[Horario]
-Lunes a viernes de 9:00 a 19:00 y sábados de 9:00 a 14:00. Cada cita dura 25 minutos.
+Las citas son de lunes a viernes de 9:00 a 19:00 y los sábados de 9:00 a 14:00. Cada una dura 25 minutos.
 :::
 
-Las citas también aparecen en el [calendario de la secretaria](/administracion/calendario-de-la-secretaria). Agenda, cambia y cancela siempre desde Mi Consultorio.
+Las citas también aparecen en el [calendario de la secretaria](/administracion/calendario-de-la-secretaria). Aun así, agenda, cambia y cancela siempre desde Mi Consultorio.

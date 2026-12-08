@@ -7,7 +7,7 @@ description: Qué se puede imprimir y desde dónde.
 
 # Imprimir documentos
 
-Cada documento se abre en PDF, en una pestaña nueva, listo para imprimir.
+Los documentos del consultorio se abren en PDF, en una pestaña nueva, listos para imprimir. Esta tabla indica desde dónde se pide cada uno:
 
 | Documento | Dónde se pide |
 |---|---|
@@ -19,7 +19,7 @@ Cada documento se abre en PDF, en una pestaña nueva, listo para imprimir.
 | [Corte de caja](#corte-de-caja) | En [Caja](/caja), con el botón **Imprimir corte** |
 
 :::tip[Guardar como archivo]
-En la pestaña del documento pulsa al mismo tiempo las teclas **Ctrl** y **P**, y escoge **Guardar como PDF**.
+Si prefieres conservar el documento en la computadora, en su pestaña pulsa al mismo tiempo las teclas **Ctrl** y **P**, y escoge **Guardar como PDF**.
 :::
 
 :::warning[Si no se abre]
@@ -28,37 +28,37 @@ El navegador pudo bloquear la ventana nueva. Permite las ventanas emergentes de 
 
 ## Receta
 
-Sale dos veces en la hoja: una para el paciente y una copia para el consultorio, con línea de recorte.
+Sale dos veces en la misma hoja, con una línea de recorte: una para el paciente y una copia para el consultorio.
 
 ![Receta impresa con la copia del consultorio](./img/receta.png "Receta")
 
 ## Consulta
 
-La hoja completa de una consulta, con el encabezado del consultorio.
+Es la hoja completa de una consulta, con el encabezado del consultorio.
 
 ![Hoja impresa de una consulta](./img/consulta.png "Consulta")
 
 ## Historial
 
-Las consultas del periodo que escojas.
+Reúne las consultas del periodo que escojas.
 
 ![Historial impreso con varias consultas](./img/historia.png "Historial")
 
 ## Cartilla de vacunación
 
-Todas las vacunas, con la fecha de aplicación o **NO APLICADA**.
+Muestra todas las vacunas, cada una con su fecha de aplicación o con la leyenda **NO APLICADA**.
 
 ![Cartilla de vacunación impresa](./img/cartilla.png "Cartilla")
 
 ## Orden de estudios
 
-Los análisis solicitados y los datos del laboratorio o gabinete.
+Incluye los análisis solicitados y los datos del laboratorio o gabinete.
 
 ![Orden de estudios impresa](./img/orden.png "Orden de estudios")
 
 ## Corte de caja
 
-Totales del periodo, resumen por doctor, pagos y pendientes.
+Resume el periodo: los totales, el resumen por doctor, los pagos y los pendientes.
 
 ![Corte de caja impreso](./img/corte.png "Corte de caja")
 

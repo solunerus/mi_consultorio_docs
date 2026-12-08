@@ -6,17 +6,17 @@ description: Cómo dejar listo Easy!Appointments y conectarlo con Mi Consultorio
 
 # Calendario de la secretaria
 
-La secretaria ve las citas en **Easy!Appointments**, un sistema aparte conectado con Mi Consultorio. Esto se configura **una sola vez**.
+La secretaria puede ver las citas en **Easy!Appointments**, un sistema de calendario aparte que está conectado con Mi Consultorio. La conexión se configura **una sola vez**, siguiendo los pasos de esta página en orden.
 
 **Quién puede hacerlo:** el administrador de Easy!Appointments, con ayuda de soporte para las claves.
 
 :::warning[Las citas se crean en Mi Consultorio]
-No des de alta citas en Easy!Appointments: no llegan a Mi Consultorio.
+No des de alta citas en Easy!Appointments, porque no llegan a Mi Consultorio.
 :::
 
 ## 1. Ajustar Easy!Appointments
 
-Abre **Configuración**:
+Primero se prepara el calendario. En Easy!Appointments, abre **Configuración**:
 
 | Dónde | Qué hacer |
 |---|---|
@@ -25,6 +25,8 @@ Abre **Configuración**:
 | **Configuración de las citas** | Activa **Deshabilitar reservas**. |
 
 ## 2. Conectarlo con Mi Consultorio
+
+Ahora se conectan los dos sistemas para que compartan la información.
 
 1. En **Integraciones**, abre **API** y copia el **Token de API** (si está vacío, escribe una clave larga y guarda). Entrégalo a soporte.
 2. En **Integraciones**, abre **Webhooks** y agrega uno. Si ya existe, edítalo.
@@ -37,26 +39,28 @@ Abre **Configuración**:
 | **Verificar SSL** | Activado. |
 | Eventos | Los de citas, clientes, servicios y proveedores. |
 
-Soporte termina la conexión en Mi Consultorio. Continúa cuando te confirme.
+Soporte termina la conexión en Mi Consultorio. Espera su confirmación antes de continuar.
 
 ## 3. Capturar precios y doctores
 
-En Mi Consultorio, en este orden:
+En Mi Consultorio, captura en este orden:
 
 1. [Precios](/catalogos/otros-catalogos#precios). Debe haber uno llamado exactamente **Consulta Estandar** (sin acento).
 2. [Doctores](/catalogos/doctores).
 
-Al guardarlos se crean solos en Easy!Appointments: no los des de alta allá. Si ya estaban capturados antes de conectar, ábrelos con **Editar** y guarda.
+Al guardarlos se crean solos en Easy!Appointments, así que no los des de alta allá. Si ya estaban capturados antes de conectar, ábrelos con **Editar** y guarda.
 
 ## 4. Crear la cuenta de la secretaria
 
-En Easy!Appointments, entra a **Usuarios**, abre **Secretarios/as**, agrega su cuenta y marca los doctores.
+Con esta cuenta, la secretaria entra a ver el calendario. En Easy!Appointments, entra a **Usuarios**, abre **Secretarios/as**, agrega su cuenta y marca los doctores.
 
 :::tip[Al agregar un doctor más adelante]
 Márcalo también en la cuenta de la secretaria.
 :::
 
 ## 5. Probar
+
+Antes de usarlo con pacientes, comprueba que los dos sistemas se comunican:
 
 1. En Mi Consultorio, [agenda una cita](/agenda/nueva-cita) con un paciente de prueba. Debe aparecer en Easy!Appointments.
 2. En Easy!Appointments, cámbiale la hora. En unos segundos debe cambiar en Mi Consultorio.

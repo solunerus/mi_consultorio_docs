@@ -6,36 +6,40 @@ description: Precios, tipos, hospitales, médicos externos, análisis, represent
 
 # Otros catálogos
 
-Todos se manejan [igual](./que-son-los-catalogos#cómo-se-manejan). Esto es lo propio de cada uno.
+Estos catálogos son más sencillos y se manejan [igual que los demás](./que-son-los-catalogos#cómo-se-manejan). Aquí se explica para qué sirve cada uno y lo que tiene de particular.
 
 ## Precios
 
-Los precios de las consultas: **Descripción** y **Costo**. Se editan, pero no se inactivan.
+Son los precios de las consultas, cada uno con su **Descripción** y su **Costo**. Se pueden editar, pero no inactivar.
 
 ## Tipos de paciente
 
-**Descripción** y **Abrevia** (hasta 3 letras). Marca **Consulta sin costo** para los pacientes a quienes no se les cobra.
+Sirven para clasificar a los pacientes. Se capturan con **Descripción** y **Abrevia** (hasta 3 letras). Marca **Consulta sin costo** en el tipo que corresponde a los pacientes a quienes no se les cobra.
 
 ![Formulario de tipo de paciente con la opción de consulta sin costo](./img/tipo-paciente-nuevo.png "Tipo de paciente")
 
 ## Tipos de visita
 
-La clase de consulta, por ejemplo *Primera vez* o *Urgencia*.
+Indican la clase de consulta, por ejemplo *Primera vez* o *Urgencia*.
 
 ## Hospitales
 
-Los que se escogen al registrar una [hospitalización](/expediente/hospitalizaciones).
+Son los que aparecen para escoger al registrar una [hospitalización](/expediente/hospitalizaciones).
 
 ## Médicos externos
 
-Laboratorios, gabinetes de rayos X y especialistas a quienes se envía al paciente (menú **Médicos**).
+Son los laboratorios, gabinetes de rayos X y especialistas a quienes se envía al paciente. En el menú aparecen como **Médicos**.
 
-- **Tipo** *Laboratorio* aparece en órdenes de laboratorio; *RX*, en órdenes de radiología.
+- El campo **Tipo** decide en qué órdenes aparecen: *Laboratorio* en las de laboratorio y *RX* en las de radiología.
 - Captura al menos un teléfono o un correo.
+
+![Campos de contacto y opciones de Tipo: Médico, Laboratorio y RX](./img/medico-tipo.png "Contacto y tipo")
 
 ## Análisis
 
-Los estudios que se pueden pedir en una [orden](/expediente/ordenes). En **Corto** pon *RX* para radiología o *Laboratorio* para laboratorio: así aparece en la orden correcta.
+Son los estudios que se pueden pedir en una [orden](/expediente/ordenes). En **Corto** escoge **RX** si es de radiología o **Laboratorio** si es de laboratorio: así aparece en la orden correcta.
+
+![Formulario de un análisis con Descripción y la lista Corto](./img/analisis-nuevo.png "Nuevo análisis")
 
 :::warning[Aquí se borra]
 En Análisis el botón es **Eliminar** y borra el registro.
@@ -43,8 +47,8 @@ En Análisis el botón es **Eliminar** y borra el registro.
 
 ## Representantes
 
-Quienes visitan de parte de laboratorios. Se escogen al registrar una [visita](/visitas-de-representantes).
+Son quienes visitan el consultorio de parte de los laboratorios. Se escogen al registrar una [visita](/visitas-de-representantes).
 
 ## Indicaciones
 
-Lista de indicaciones frecuentes: solo **Descripción**.
+Es una lista de indicaciones frecuentes y solo pide la **Descripción**.

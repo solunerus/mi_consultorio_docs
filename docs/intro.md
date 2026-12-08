@@ -16,11 +16,13 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Manual de usuario de Mi Consultorio
 
-**Mi Consultorio** reúne el trabajo diario del consultorio: expedientes de pacientes, consultas y recetas, agenda de citas, cobros e impresos, en un mismo lugar y desde cualquier dispositivo.
+**Mi Consultorio** reúne en un mismo lugar el trabajo diario del consultorio: los expedientes de los pacientes, las consultas y recetas, la agenda de citas, los cobros y los impresos. Puedes usarlo desde cualquier dispositivo.
 
-¿Es tu primera vez y quieres saber cómo usar el sistema correctamente? Siempre puedes consultar y tener de referencia la explicación de [un día en el consultorio](/un-dia-en-el-consultorio): el recorrido de una visita de un paciente y quién hace cada cosa en el sistema.
+¿Es tu primera vez? Para ver cómo se usa el sistema en la práctica, comienza por [Un día en el consultorio](/un-dia-en-el-consultorio): recorre la visita de un paciente de principio a fin y muestra quién hace cada cosa. Puedes volver a esa página siempre que la necesites como referencia.
 
 ## ¿Qué quieres hacer?
+
+Escoge la tarea que necesitas para ir a la página que la explica.
 
 <div className="tarjetas">
   <Link to="/primeros-pasos/iniciar-sesion">
@@ -51,13 +53,13 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Antes de empezar
 
-Es necesario explicar algunas cosas que veras a lo largo de este manual y es necesario entender un poco de ellas, tomalo como retroalimentacion:
- 
-- Cada persona ve solo lo que su **perfil** permite. Si no encuentras una pantalla o un botón, revisa [Perfiles y permisos](/primeros-pasos/perfiles-y-permisos).
-- Lo que aparece en **negrita** es un botón, una pestaña o un campo, escrito como lo ves en pantalla.
-- Dentro del manual de usuario encontrarás, explicado con palabras, a dónde dirigirte en el menú de la izquierda. Por ejemplo: dirígete a **Precios**, en la sección **Catálogos**.
-- Haz clic en una imagen para verla en grande.
+Estas indicaciones te ayudarán a aprovechar mejor el manual:
+
+- Cada persona ve solo lo que su **perfil** permite, así que tu pantalla puede mostrar menos opciones que otras. Si no encuentras una pantalla o un botón, revisa [Perfiles y permisos](/primeros-pasos/perfiles-y-permisos).
+- Las palabras en **negrita** son botones, pestañas o campos, escritos tal como los verás en pantalla.
+- Cuando hay que ir a una pantalla, el manual te dice con palabras dónde está en el menú de la izquierda. Por ejemplo: dirígete a **Precios**, en la sección **Catálogos**.
+- Haz clic en cualquier imagen para verla en grande.
 
 :::info[Los datos de las imágenes son de ejemplo]
-Los pacientes, doctores y teléfonos de las capturas son inventados y se colocaron únicamente como referencia y ejemplo.
+Los pacientes, doctores y teléfonos que aparecen en las imágenes son inventados y solo sirven como ejemplo.
 :::

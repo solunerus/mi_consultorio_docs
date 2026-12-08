@@ -6,7 +6,7 @@ description: Registrar las visitas de los representantes de laboratorios.
 
 # Visitas de representantes
 
-Registro de las visitas de laboratorios y farmacéuticas. Para entrar, dirígete a **Visitas Representantes**, en la sección **Operación** del menú.
+Aquí se lleva el registro de las visitas de laboratorios y farmacéuticas: quién vino, cuándo y qué dejó o presentó. Para entrar, dirígete a **Visitas Representantes**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador registran y editan. Médico y Consulta solo ven.
 
@@ -15,9 +15,9 @@ Registro de las visitas de laboratorios y farmacéuticas. Para entrar, dirígete
 ## Registrar una visita
 
 1. Haz clic en **Nuevo**.
-2. Escoge el **Representante**, escribe las **Observaciones** (qué dejó o presentó) y revisa la **Fecha**.
+2. Escoge el **Representante**, anota en **Observaciones** qué dejó o presentó y revisa la **Fecha**.
 3. Haz clic en **Guardar**.
 
 ![Formulario para registrar una visita](./img/visita-nueva.png "Nueva visita")
 
-Para corregirla, usa **Editar** en su renglón. Si el representante no está en la lista, agrégalo en [Representantes](/catalogos/otros-catalogos#representantes).
+Para corregir una visita, usa **Editar** en su renglón. Si el representante no está en la lista, agrégalo primero en [Representantes](/catalogos/otros-catalogos#representantes).

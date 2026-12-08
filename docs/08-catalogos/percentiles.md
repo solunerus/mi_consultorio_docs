@@ -6,17 +6,23 @@ description: Las tablas de referencia de la gráfica de medidas.
 
 # Percentiles
 
-Tablas de peso, talla y perímetro cefálico por edad y sexo. Con ellas la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal. Para entrar, dirígete a **Percentiles**, en la sección **Catálogos** del menú.
+Son tablas de referencia de peso, talla y perímetro cefálico por edad y sexo. Con ellas, la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal y permite comparar el crecimiento del paciente. Para entrar, dirígete a **Percentiles**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** el Administrador captura; Médico y Consulta ven.
 
 ## Capturar una tabla
 
-1. La primera vez, abre **Tipos de percentil** y crea con **Nuevo tipo**: PESO, TALLA y PERIMETRO CEFALICO.
-2. Escoge el tipo y **Niños** o **Niñas**.
-3. Haz clic en **Nuevo**, escribe los **Meses** y los siete percentiles, y **Guarda**.
+1. La primera vez, abre **Tipos de percentil** y crea con **Nuevo tipo** estos tres: PESO, TALLA y PERIMETRO CEFALICO.
 
-**Ver gráfica** dibuja la tabla escogida.
+   ![Tipos de percentil con el botón Nuevo tipo y los tres tipos creados](./img/percentil-tipos.png "Los tres tipos")
+
+2. Escoge el tipo y **Niños** o **Niñas**.
+
+   ![Tarjetas de los tipos y selector de Niños o Niñas](./img/percentil-tabla.png "Tipo y sexo")
+
+3. Haz clic en **Nuevo**, escribe los **Meses** y los siete percentiles, y haz clic en **Guardar**.
+
+Con **Ver gráfica** se dibuja la tabla escogida.
 
 :::warning[Escribe los nombres tal cual]
 La gráfica del paciente solo reconoce los tipos llamados **PESO**, **TALLA** y **PERIMETRO CEFALICO**.

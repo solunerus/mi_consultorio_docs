@@ -6,7 +6,7 @@ description: Cómo leer la pestaña Hoy de la Agenda.
 
 # Citas de hoy
 
-La pestaña **Hoy** muestra las citas del día y el estado de cada doctor.
+La pestaña **Hoy** te permite seguir el día de un vistazo: muestra las citas, en qué punto va cada paciente y si cada doctor está libre.
 
 ![Pestaña Hoy de la Agenda con las citas del día](./img/hoy.png "Pestaña Hoy")
 
@@ -14,10 +14,16 @@ La pestaña **Hoy** muestra las citas del día y el estado de cada doctor.
 
 Arriba ves cuántas citas ya se atendieron y cuántas hay en cada estado: **Atendidas**, **En consulta**, **Esperando**, **Por llegar** y **No vino**. Las canceladas no se cuentan.
 
-- Haz clic en un color de la barra para ver esas citas en la lista.
-- Si hay citas sin hora, **Ver por confirmar** te lleva a [ponérsela](./por-confirmar).
+![Tarjeta Cómo va el día, con la barra de colores, las cantidades y el botón Ver por confirmar](./img/como-va.png "Cómo va el día")
+
+- Haz clic en un color de la barra para ver en la lista solo esas citas.
+- Si hay citas sin hora, **Ver por confirmar** te la muestra y te deja [confirmar](./por-confirmar) la cita.
 
 ## La lista de citas
+
+Con las pestañas de la lista puedes ver solo lo que te interesa en cada momento:
+
+![Lista de citas de hoy con sus pestañas, el filtro de doctores y el buscador](./img/lista.png "La lista de citas")
 
 | Pestaña | Qué muestra |
 |---|---|
@@ -27,21 +33,29 @@ Arriba ves cuántas citas ya se atendieron y cuántas hay en cada estado: **Aten
 | **En consulta** | Quienes están con el doctor. |
 | **Terminadas** | Atendidas, canceladas y las que no asistieron. |
 
-Usa **Todos los doctores** para ver los de uno solo y **Buscar paciente** para encontrar un nombre.
+También puedes usar **Todos los doctores** para ver las citas de uno solo y **Buscar paciente** para encontrar un nombre.
 
-Dos avisos que conviene mirar:
+La columna **Hora** muestra la hora de la cita. Si el paciente está **Esperando**, muestra a qué hora llegó, y si está **En consulta**, desde qué hora está con el doctor.
 
-- **Debió llegar hace** (con los minutos): pasó la hora y el paciente no ha llegado.
-- **Debe** (con la cantidad): tiene un pago pendiente en [Caja](/caja).
+Hay dos avisos que conviene revisar:
+
+- **Debió llegar hace** (con los minutos): ya pasó la hora y el paciente no ha llegado.
+- **Debe** (con la cantidad): el paciente tiene un pago pendiente en [Caja](/caja).
+
+![Una cita con el aviso Debió llegar hace y otra con el aviso Debe](./img/avisos-renglon.png "Los dos avisos")
 
 ## Los botones de cada cita
 
-El botón principal cambia según el momento: **Llegó**, **Pasar a consulta**, **Abrir la consulta** o **Ver resumen**. Consulta [cómo usarlos](./paciente-llega-y-pasa-a-consulta).
+Cada cita tiene un botón principal que cambia según el momento: **Llegó**, **Pasar a consulta**, **Abrir la consulta** o **Ver resumen**. Así tienes a la mano el siguiente paso. Consulta [cómo usarlos](./paciente-llega-y-pasa-a-consulta).
 
-El botón de los tres puntos tiene las demás opciones.
+![Cuatro citas con los botones Llegó, Pasar a consulta, Abrir la consulta y Ver resumen](./img/botones.png "El botón cambia según el momento")
+
+Las demás opciones están en el botón de los tres puntos.
 
 ![Menú de opciones de una cita](./img/hoy-mas.png "Más opciones de la cita")
 
 ## Doctores ahora
 
-Debajo de la lista está cada doctor como **Disponible** o **En consulta**. Si alguien lo está esperando, lo indica.
+Debajo de la lista aparece cada doctor como **Disponible** o **En consulta**. Si alguien lo está esperando, también se indica.
+
+![Tarjeta Doctores ahora con un doctor disponible y otro en consulta](./img/doctores-ahora.png "Doctores ahora")

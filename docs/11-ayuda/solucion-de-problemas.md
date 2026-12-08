@@ -6,6 +6,8 @@ description: Qué hacer ante las situaciones más comunes.
 
 # Solución de problemas
 
+Antes de pedir ayuda, busca aquí tu caso. Las situaciones están agrupadas según lo que estabas haciendo.
+
 ## Acceso
 
 | Qué pasa | Qué hacer |
@@ -18,7 +20,7 @@ description: Qué hacer ante las situaciones más comunes.
 
 | Qué pasa | Qué hacer |
 |---|---|
-| No me deja guardar. | Revisa los campos marcados en rojo; los que llevan * son obligatorios. |
+| No me deja guardar. | Revisa los campos marcados en rojo. Los que llevan un asterisco son obligatorios. |
 | No aparece un doctor, medicamento, diagnóstico u hospital. | Falta en [Catálogos](/catalogos) o está inactivo. |
 | La lista sale vacía. | Borra el texto de **Buscar** y los filtros. |
 | *El paciente está inactivo.* | [Actívalo](/pacientes/editar-e-inactivar#activar-de-nuevo) si volverá a atenderse. |
@@ -50,6 +52,6 @@ description: Qué hacer ante las situaciones más comunes.
 
 ## La pantalla no responde
 
-Recarga la página pulsando al mismo tiempo las teclas **Ctrl**, **Shift** y **R** (en Mac, **Cmd**, **Shift** y **R**).
+Primero recarga la página pulsando al mismo tiempo las teclas **Ctrl**, **Shift** y **R** (en Mac, **Cmd**, **Shift** y **R**).
 
-Si el problema sigue, avisa a quien da soporte: di qué pantalla era, qué estabas haciendo y qué mensaje apareció. Una captura de pantalla ayuda mucho.
+Si el problema sigue, avisa a quien da soporte. Para que pueda ayudarte más rápido, di en qué pantalla estabas, qué estabas haciendo y qué mensaje apareció. Una captura de pantalla ayuda mucho.

@@ -6,6 +6,8 @@ description: Las palabras del sistema, en pocas líneas.
 
 # Glosario
 
+Estas son las palabras que usan el sistema y este manual, explicadas en pocas líneas.
+
 | Palabra | Qué significa |
 |---|---|
 | **Agendada** | Cita que ya tiene día y hora. |
@@ -15,6 +17,7 @@ description: Las palabras del sistema, en pocas líneas.
 | **Catálogo** | Lista de opciones que aparece en los formularios. |
 | **Cierre** | Último paso de la consulta. |
 | **Corte** | Resumen impreso de lo cobrado en un periodo. |
+| **Dashboard** | El [tablero de inicio](/inicio/tablero), con lo que pasa hoy en el consultorio. |
 | **Dosificación** | Cada cuánto y cómo se toma un medicamento. |
 | **Esperando** | El paciente llegó y aún no pasa con el doctor. |
 | **Expediente** | Todo lo de un paciente: datos, consultas, vacunas, hospitalizaciones y órdenes. |

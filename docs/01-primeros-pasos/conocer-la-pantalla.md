@@ -6,45 +6,65 @@ description: El menú, la campana de avisos, tu cuenta y cómo se usan las lista
 
 # Conocer la pantalla
 
+Antes de empezar a trabajar, conviene que ubiques las partes que usarás casi todos los días: el menú, la campana de avisos, tu cuenta y las listas.
+
 ## El menú
 
-Está a la izquierda. Haz clic en una opción para abrirla.
+Lo encuentras a la izquierda de la pantalla y desde ahí llegas a cada sección. Solo haz clic en la opción que quieras abrir.
 
 ![Menú de Recepción con los contadores de Agenda y Caja](./img/menu-lateral.png "Menú de una cuenta de Recepción")
 
+Las opciones están agrupadas de esta manera:
+
 | Grupo | Qué hay |
 |---|---|
-| **Dashboard** | El [tablero de inicio](/inicio/tablero). |
-| **Operación** | [Agenda](/agenda), [Caja](/caja), [Pacientes](/pacientes) y [Visitas representantes](/visitas-de-representantes). |
-| **Consultas** | La [Bitácora](/administracion/bitacora). |
+| **Dashboard** | El [tablero de inicio](/inicio/tablero), con el resumen del día. |
+| **Operación** | El trabajo diario: [Agenda](/agenda), [Caja](/caja), [Pacientes](/pacientes) y [Visitas representantes](/visitas-de-representantes). |
+| **Consultas** | La [Bitácora](/administracion/bitacora), donde se revisa quién hizo cada cosa. |
 | **Catálogos** | Las [listas del sistema](/catalogos): doctores, medicamentos, precios y más. |
-| **Administración** | [Usuarios](/administracion/usuarios) y [perfiles](/administracion/perfiles). |
+| **Administración** | Las cuentas del personal ([usuarios](/administracion/usuarios)) y sus [perfiles](/administracion/perfiles). |
 
-Los números del menú son **pendientes**: en **Agenda**, las citas que faltan por atender o confirmar; en **Caja**, los pagos de hoy sin cobrar.
+Los números que aparecen en el menú son **pendientes**: en **Agenda** son las citas que faltan por atender o confirmar, y en **Caja**, los pagos de hoy que aún no se cobran.
 
-Arriba del menú puedes cambiar entre **modo claro** (sol) y **modo oscuro** (luna).
+Arriba del menú puedes cambiar la apariencia del sistema entre **modo claro** (icono del sol) y **modo oscuro** (icono de la luna).
+
+![Botón con un sol y una luna para cambiar la apariencia](./img/tema.png "Modo claro y modo oscuro")
 
 ## La campana
 
-El número junto a la campana indica cuántas cosas hay que atender **hoy**. Al abrirla ves los avisos que te corresponden y las citas de **Hoy**, **Mañana** y **Pasado**. Cada aviso te lleva a donde se resuelve.
+La campana reúne lo que está por resolverse. El número que aparece junto a ella indica cuántas cosas hay que atender **hoy**.
+
+Al abrirla ves los avisos que te corresponden y las citas de **Hoy**, **Mañana** y **Pasado**. Cada aviso funciona como un acceso directo: al hacer clic en él, el sistema te lleva a la pantalla donde se resuelve ese pendiente.
 
 ![Panel de la campana con pagos pendientes, citas por confirmar y citas próximas](./img/campana.png "Avisos de la campana")
 
 ## Tu cuenta
 
-Haz clic en tu foto, arriba a la derecha.
+Al hacer clic en tu foto, arriba a la derecha, se abre el menú de tu cuenta con estas opciones:
+
+- **Actividad:** muestra lo que has hecho en Mi Consultorio y cuándo.
+- **Configuración:** permite cambiar tu foto, tus datos, tu correo y tu contraseña, como se explica en [Tu cuenta](./tu-cuenta).
+- **Cerrar sesión:** sale del sistema. Úsala siempre que compartas la computadora.
 
 ![Menú de la cuenta con Actividad, Configuración y Cerrar sesión](./img/menu-usuario.png "Menú de tu cuenta")
 
 ## Las listas
 
-Pacientes, catálogos y usuarios se manejan igual:
+Varias pantallas, como las de pacientes, catálogos y usuarios, muestran la información en forma de lista. Todas se manejan igual, así que basta con aprenderlo una vez. Según tu perfil, verás más o menos opciones. Las más comunes son:
 
-- **Buscar:** escribe en **Buscar**; con **Buscar por** limitas a un dato.
-- **Ordenar:** haz clic en el título de una columna.
-- **Ver más registros:** usa **Mostrar** y los números de página, abajo.
-- **Ficha:** despliega el resto de los datos del renglón.
+- **Buscar:** escribe en el campo **Buscar** para encontrar un registro. Con **Buscar por** puedes limitar la búsqueda a un solo dato.
+
+  ![Barra de búsqueda de una lista, con Buscar, Buscar por, Avanzada y Borrar](./img/lista-buscar.png "El buscador de las listas")
+
+- **Ordenar:** haz clic en el título de una columna para ordenar la lista por ese dato.
+- **Ver más registros:** abajo, avanza con los números de página o escoge en **Mostrar** cuántos registros ver en cada una.
+
+  ![Registros encontrados, Mostrar y números de página](./img/lista-paginas.png "Al pie de la lista")
+
+- **Ficha:** despliega el resto de los datos de ese renglón. Para ocultarlos, haz clic en **Cerrar**.
+
+  ![Renglón de una lista con su ficha desplegada](./img/lista-ficha.png "Una ficha abierta")
 
 :::tip[Inactivar no borra]
-Lo que ya no se usa se **inactiva**: deja de ofrecerse, pero su historial se conserva y se puede **activar** de nuevo.
+Lo que ya no se usa no se borra, se **inactiva**. Deja de ofrecerse en las demás pantallas, pero su historial se conserva y puedes **activarlo** de nuevo cuando lo necesites.
 :::

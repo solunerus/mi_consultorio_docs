@@ -6,7 +6,9 @@ description: Las listas que se escogen en los formularios y cómo se manejan.
 
 # Qué son los catálogos
 
-Son las listas que aparecen para escoger en los formularios. Se capturan una vez, en el menú **Catálogos**.
+Son las listas de opciones que aparecen en los formularios, como los medicamentos al hacer una receta o los doctores al agendar una cita. Se capturan una sola vez, en el menú **Catálogos**, y después solo tienes que escoger.
+
+Esta tabla muestra dónde se usa cada uno y qué perfil puede editarlo:
 
 | Catálogo | Se usa en | Lo edita |
 |---|---|---|
@@ -29,11 +31,15 @@ El Administrador puede editarlos todos. En los catálogos del Médico, solo el A
 
 ## Cómo se manejan
 
+Los catálogos funcionan de manera parecida, con estos botones:
+
 | Botón | Qué hace |
 |---|---|
-| **Nuevo** | Agrega un registro. Llena los campos con * y haz clic en **Guardar**. |
-| **Editar** | Corrige sus datos. |
-| **Ficha** | Muestra el detalle. |
+| **Nuevo** | Agrega un registro. Llena los campos marcados con un asterisco y haz clic en **Guardar**. |
+| **Editar** | Corrige los datos de un registro. |
+| **Ficha** | Muestra su detalle. |
 | **Inactivar** o **Activar** | Deja de ofrecerlo en los formularios, o lo recupera. El historial no cambia. |
+
+![Renglón de un catálogo con los botones Editar, Inactivar y Ficha](./img/botones.png "Botones de cada renglón")
 
 Para encontrar un registro, usa [el buscador de la lista](/primeros-pasos/conocer-la-pantalla#las-listas).

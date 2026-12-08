@@ -6,19 +6,27 @@ description: Encontrar el expediente de un paciente.
 
 # Buscar un paciente
 
-Entra con **Buscar paciente** desde el tablero.
+Cada paciente tiene un expediente con sus datos y su historia. El buscador te lleva a él sin tener que recorrer toda la lista. Para entrar, haz clic en **Buscar paciente** en el tablero.
 
 **Quién puede hacerlo:** todos los perfiles, excepto Cliente.
 
-1. Escribe en **Buscar** parte del nombre, teléfono, correo o ciudad.
-2. En el renglón del paciente, haz clic en **Abrir** para ver su [resumen](./resumen-del-paciente).
+1. En el campo **Buscar**, escribe parte del nombre, teléfono, correo o ciudad. No hace falta escribirlo completo.
+2. Cuando encuentres al paciente, haz clic en **Abrir**, en su renglón, para ver su [resumen](./resumen-del-paciente).
 
 ![Lista de pacientes con el buscador y las acciones de cada renglón](./img/buscar.png "Lista de pacientes")
 
-- Las pestañas **Todos**, **Activos** e **Inactivos** filtran la lista.
-- La etiqueta **Hoy** señala a quien tiene cita hoy.
-- Si no existe, haz clic en **Nuevo** para [registrarlo](./nuevo-paciente).
+En esta lista también te sirven:
+
+- Las pestañas **Todos**, **Activos** e **Inactivos**, para ver solo a los pacientes de ese estado.
+
+  ![Pestañas Todos, Activos e Inactivos con su cantidad de pacientes](./img/pestanas.png "Pacientes por estado")
+
+- La etiqueta **Hoy**, que señala a quien tiene cita el día de hoy.
+
+  ![Renglón de un paciente con la etiqueta Hoy debajo de la fecha](./img/renglon.png "La etiqueta Hoy")
+
+- El botón **Nuevo**, para [registrar](./nuevo-paciente) a quien todavía no existe.
 
 :::tip[El menú Pacientes abre el último paciente]
-Al entrar a **Pacientes**, en la sección **Operación** del menú, ves al último paciente con el que trabajaste. Para ver la lista, usa **Buscar paciente**.
+Al entrar a **Pacientes**, en la sección **Operación** del menú, el sistema muestra al último paciente con el que trabajaste siempre y cuando hayas realizado una consulta primero con ese paciente, esto es para que continúes donde te quedaste. Si buscas a otro, usa **Buscar paciente**.
 :::

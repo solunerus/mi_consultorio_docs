@@ -6,7 +6,7 @@ description: Qué puede hacer cada perfil del consultorio.
 
 # Perfiles y permisos
 
-Tu **perfil** decide qué pantallas ves y qué puedes hacer en ellas. Lo asigna el administrador.
+En un consultorio no todas las personas hacen lo mismo, por eso cada cuenta tiene un **perfil**. El perfil decide qué pantallas ves y qué puedes hacer en ellas, y lo asigna el administrador.
 
 | Perfil | Qué puede hacer |
 |---|---|
@@ -18,12 +18,12 @@ Tu **perfil** decide qué pantallas ves y qué puedes hacer en ellas. Lo asigna 
 | **Consulta (solo lectura)** | Ver e imprimir expedientes, catálogos y bitácora, sin cambiar nada. |
 | **Cliente** | Cuenta recién registrada: solo ve el inicio. |
 
-Estos son los permisos iniciales; el administrador puede [ajustarlos](/administracion/perfiles).
+Estos son los permisos con los que empieza cada perfil, y el administrador puede [ajustarlos](/administracion/perfiles). Si te falta una pantalla o un botón que necesitas para tu trabajo, pídeselo, el administrador puede añadir si quiere permisos a perfiles.
 
 ## Cuentas de doctor
 
-Si tu cuenta está ligada a un doctor:
+Cuando una cuenta está ligada a un doctor del consultorio, el sistema se adapta a su trabajo:
 
 - el tablero te avisa cuando un paciente **pasó contigo a consulta**;
 - ves **tus** citas;
-- sales escogido como quien atiende al abrir una consulta.
+- al abrir una consulta, ya apareces escogido como quien atiende.

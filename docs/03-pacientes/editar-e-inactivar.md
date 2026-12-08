@@ -6,16 +6,29 @@ description: Corregir los datos de un paciente, inactivarlo y activarlo de nuevo
 
 # Editar e inactivar un paciente
 
+Los datos de un paciente cambian con el tiempo y algunos dejan de acudir. Así mantienes su expediente al día.
+
 ## Corregir sus datos
+
+Úsalo cuando cambie su teléfono o su dirección, o cuando haya un dato mal escrito.
 
 **Quién puede hacerlo:** Médico, Recepción y Administrador.
 
-1. En el resumen, haz clic en **Modificar datos** (o **Editar** en la lista).
+1. En el resumen del paciente, haz clic en **Modificar datos**.
+
+   ![Botones del resumen del paciente, con Modificar datos al final](./img/modificar-boton.png "En el resumen: Modificar datos")
+
+   También puedes empezar desde la [lista de pacientes](./buscar-paciente), con el botón **Editar** de su renglón.
+
+   ![Renglón de un paciente con los botones Abrir, Editar, Inactivar y Ficha](./img/renglon.png "En la lista: Editar")
+
 2. Cambia lo necesario y haz clic en **Guardar**.
+
+   ![Ventana Editar paciente con los datos personales y el botón Guardar](./img/editar.png "Editar paciente")
 
 ## Inactivar
 
-Un paciente que ya no se atiende no se borra: se inactiva y conserva su historial.
+Un paciente que ya no se atiende no se borra: se inactiva. Así deja de usarse en el trabajo diario, pero conserva todo su historial.
 
 **Quién puede hacerlo:** Administración y Administrador.
 
@@ -25,9 +38,11 @@ Un paciente que ya no se atiende no se borra: se inactiva y conserva su historia
 ![Confirmación para inactivar a un paciente](./img/inactivar-confirmar.png "Confirmación")
 
 :::warning[Sus citas pendientes se cancelan]
-Además, ya no se le pueden registrar consultas ni citas.
+Además, mientras esté inactivo no se le pueden registrar consultas ni citas.
 :::
 
 ## Activar de nuevo
 
-En la lista, haz clic en **Activar**. Las citas que se cancelaron y aún no pasan regresan; si su hora ya está ocupada, quedan **por confirmar**.
+Si el paciente regresa, no hace falta registrarlo otra vez: en la lista, haz clic en **Activar**. Las citas que se cancelaron y aún no pasan se recuperan; si su hora ya está ocupada, quedan **por confirmar**.
+
+![Renglón de un paciente inactivo con el botón Activar](./img/activar.png "Activar a un paciente inactivo")

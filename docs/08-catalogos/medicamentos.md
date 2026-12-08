@@ -6,7 +6,7 @@ description: Los medicamentos que se pueden recetar, con sus presentaciones y do
 
 # Medicamentos
 
-Cada medicamento tiene presentaciones (como gotas o jarabe) y cada presentación sus dosis. Para entrar, dirígete a **Medicamentos**, en la sección **Catálogos** del menú.
+Son los medicamentos que el doctor puede recetar. Cada uno tiene presentaciones (como gotas o jarabe) y cada presentación tiene sus dosis, así al hacer la receta basta con escogerlos. Para entrar, dirígete a **Medicamentos**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Médico y Administrador.
 
@@ -16,18 +16,20 @@ Cada medicamento tiene presentaciones (como gotas o jarabe) y cada presentación
 
 1. Haz clic en **Nuevo**.
 2. Escribe la **Descripción** del medicamento.
-3. En **Presentaciones**, escribe **Descripción** y **Dosificación** (cómo se toma) y haz clic en **Agregar presentación**.
+3. En **Presentaciones**, escribe la **Descripción** y la **Dosificación** (cómo se toma) y haz clic en **Agregar presentación**.
 4. Escoge cada presentación y agrega sus **Dosis**.
 5. Haz clic en **Guardar medicamento**.
 
 ![Formulario de un medicamento con presentaciones y dosis](./img/medicamento-nuevo.png "Nuevo medicamento")
 
-Para guardar se necesita al menos una presentación, y cada una con al menos una dosis.
+Para guardar se necesita al menos una presentación, y cada una debe tener al menos una dosis.
 
 ## Consultar o cambiar
 
-- **Ver** muestra las presentaciones y sus dosis.
-- **Editar** permite cambiarlas, agregar o quitar.
-- **Inactivar** (solo el Administrador) deja de ofrecerlo en las recetas nuevas.
+En la lista de medicamentos puedes usar:
+
+- **Ver**, para revisar las presentaciones y sus dosis.
+- **Editar**, para cambiarlas, agregar más o quitarlas.
+- **Inactivar**, para que deje de ofrecerse en las recetas nuevas. Solo lo puede hacer el Administrador.
 
 ![Detalle de un medicamento](./img/medicamento-detalle.png "Presentaciones y dosis")
