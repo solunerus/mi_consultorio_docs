@@ -12,7 +12,7 @@ Aquí se cobran las consultas, en efectivo. Entra por **Operación ▸ Caja**.
 
 ![Caja con el resumen del día y las consultas pendientes de pago](./img/caja.png "Consultas pendientes de pago")
 
-Arriba ves lo cobrado, lo que falta por cobrar y las consultas del periodo.
+Arriba, el resumen de **Cobros** muestra cuánto falta por cobrar, lo cobrado en efectivo y las consultas del periodo. Si quedan consultas sin cobrar de días anteriores, haz clic en **Ver lo pendiente**.
 
 ## Cobrar una consulta
 

@@ -10,6 +10,13 @@ La pestaña **Hoy** muestra las citas del día y el estado de cada doctor.
 
 ![Pestaña Hoy de la Agenda con las citas del día](./img/hoy.png "Pestaña Hoy")
 
+## Cómo va el día
+
+Arriba ves cuántas citas ya se atendieron y cuántas hay en cada estado: **Atendidas**, **En consulta**, **Esperando**, **Por llegar** y **No vino**. Las canceladas no se cuentan.
+
+- Haz clic en un color de la barra para ver esas citas en la lista.
+- Si hay citas sin hora, **Ver por confirmar** te lleva a [ponérsela](./por-confirmar).
+
 ## La lista de citas
 
 | Pestaña | Qué muestra |

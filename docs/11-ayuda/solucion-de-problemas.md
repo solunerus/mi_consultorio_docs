@@ -10,7 +10,7 @@ description: Qué hacer ante las situaciones más comunes.
 
 | Qué pasa | Qué hacer |
 |---|---|
-| No recuerdo mi contraseña. | Usa [¿Olvidaste tu contraseña?](/primeros-pasos/iniciar-sesion#si-olvidaste-tu-contraseña) |
+| No recuerdo mi contraseña. | Usa [Olvidé mi contraseña](/primeros-pasos/iniciar-sesion#si-olvidaste-tu-contraseña) |
 | Mis datos son correctos y no entro. | Pide al administrador que revise si tu cuenta está activa. |
 | Solo veo el inicio, o falta una pantalla o un botón. | Tu [perfil](/primeros-pasos/perfiles-y-permisos) no lo incluye. Consúltalo con el administrador. |
 
