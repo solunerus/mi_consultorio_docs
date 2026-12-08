@@ -23,6 +23,6 @@ description: Las palabras del sistema, en pocas líneas.
 | **Percentil** | Comparación del peso o talla de un niño con otros de su edad y sexo. |
 | **Perfil** | Los permisos de una cuenta. |
 | **Por confirmar** | Cita que el doctor sugirió y falta ponerle hora. |
-| **Presentación** | Forma en que viene un medicamento: gotas, jarabe… |
+| **Presentación** | Forma en que viene un medicamento, como gotas o jarabe. |
 | **Signos** | Peso, talla, perímetro cefálico y temperatura. |
 | **Sobrecupo** | Cita encimada a otra a propósito. |

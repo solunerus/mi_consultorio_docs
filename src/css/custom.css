@@ -16,6 +16,7 @@
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
   --manual-acento: #ff6a00;
+  --manual-grupo: #c2410c;
 }
 
 [data-theme='dark'] {
@@ -27,6 +28,7 @@
   --ifm-color-primary-lighter: #b0c8ff;
   --ifm-color-primary-lightest: #d3e0ff;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --manual-grupo: #ff9248;
 }
 
 /* Capturas: el diseño está en src/components/Captura. */
@@ -114,17 +116,54 @@
   display: block;
 }
 
-/* Menú lateral: los títulos de grupo se distinguen de las secciones. */
+/*
+ * Menú lateral: tres niveles que se distinguen a simple vista.
+ * 1. Grupo (Empezar, Trabajo diario…): en mayúsculas, grande y en naranja.
+ * 2. Sección o página suelta (Pacientes, Caja…): tamaño normal y en negrita.
+ * 3. Página dentro de una sección: más pequeña y suave, junto a una línea que la agrupa.
+ */
 .menu-grupo:not(:first-child) {
-  margin-top: 1rem;
+  margin-top: 0.9rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
 }
 
 .menu-grupo > .menu__list-item-collapsible > .menu__link {
-  color: var(--ifm-color-emphasis-600);
-  font-size: 0.8rem;
-  font-weight: 700;
+  color: var(--manual-grupo);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .menu-grupo > .menu__list {
   padding-left: 0;
+}
+
+.theme-doc-sidebar-item-link-level-1 > .menu__link,
+.theme-doc-sidebar-item-link-level-2 > .menu__link,
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.theme-doc-sidebar-item-link-level-1 > .menu__link:not(.menu__link--active),
+.theme-doc-sidebar-item-link-level-2 > .menu__link:not(.menu__link--active),
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link:not(.menu__link--active) {
+  color: var(--ifm-color-emphasis-900);
+}
+
+.theme-doc-sidebar-item-category-level-2 > .menu__list {
+  margin-left: 0.75rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--ifm-color-emphasis-300);
+}
+
+.theme-doc-sidebar-item-link-level-3 > .menu__link {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.theme-doc-sidebar-item-link-level-3 > .menu__link:not(.menu__link--active) {
+  color: var(--ifm-color-emphasis-700);
 }

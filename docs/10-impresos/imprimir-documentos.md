@@ -11,19 +11,19 @@ Cada documento se abre en PDF, en una pestaña nueva, listo para imprimir.
 
 | Documento | Dónde se pide |
 |---|---|
-| [Receta](#receta) | Resumen del paciente ▸ **Ver más** ▸ **Imprimir receta** |
-| [Consulta](#consulta) | [Historia clínica](/consulta/historia-clinica) ▸ **Imprimir** |
-| [Historial](#historial) | Historia clínica ▸ **Imprimir historial** |
-| [Cartilla](#cartilla-de-vacunación) | [Vacunas](/expediente/cartilla-de-vacunacion) ▸ **Imprimir cartilla** |
-| [Orden de estudios](#orden-de-estudios) | [Órdenes](/expediente/ordenes) ▸ **Ver más** ▸ **Imprimir** |
-| [Corte de caja](#corte-de-caja) | [Caja](/caja) ▸ **Imprimir corte** |
+| [Receta](#receta) | En el resumen del paciente, abre **Ver más** y usa **Imprimir receta** |
+| [Consulta](#consulta) | En la [Historia clínica](/consulta/historia-clinica), con el botón **Imprimir** |
+| [Historial](#historial) | En la Historia clínica, con el botón **Imprimir historial** |
+| [Cartilla](#cartilla-de-vacunación) | En [Vacunas](/expediente/cartilla-de-vacunacion), con el botón **Imprimir cartilla** |
+| [Orden de estudios](#orden-de-estudios) | En [Órdenes](/expediente/ordenes), abre **Ver más** y usa **Imprimir** |
+| [Corte de caja](#corte-de-caja) | En [Caja](/caja), con el botón **Imprimir corte** |
 
 :::tip[Guardar como archivo]
-En la pestaña del documento pulsa **Ctrl+P** y escoge **Guardar como PDF**.
+En la pestaña del documento pulsa al mismo tiempo las teclas **Ctrl** y **P**, y escoge **Guardar como PDF**.
 :::
 
 :::warning[Si no se abre]
-El navegador pudo bloquear la ventana nueva. Permite las ventanas emergentes de MiConsultorio e inténtalo otra vez.
+El navegador pudo bloquear la ventana nueva. Permite las ventanas emergentes de Mi Consultorio e inténtalo otra vez.
 :::
 
 ## Receta

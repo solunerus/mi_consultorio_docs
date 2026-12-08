@@ -6,7 +6,7 @@ description: Los doctores del consultorio (catálogo Atendió).
 
 # Doctores
 
-Los doctores que atienden en el consultorio. Entra por **Catálogos ▸ Atendió**.
+Los doctores que atienden en el consultorio. Para entrar, dirígete a **Atendió**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Administración y Administrador.
 

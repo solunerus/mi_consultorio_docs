@@ -6,7 +6,7 @@ description: Las pestañas de la Agenda y los estados de una cita.
 
 # Conocer la Agenda
 
-En la Agenda se dan las citas y se lleva el día del consultorio. Entra por **Operación ▸ Agenda**.
+En la Agenda se dan las citas y se lleva el día del consultorio. Para entrar, dirígete a **Agenda**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador.
 
@@ -34,4 +34,4 @@ El botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cu
 Lunes a viernes de 9:00 a 19:00 y sábados de 9:00 a 14:00. Cada cita dura 25 minutos.
 :::
 
-Las citas también aparecen en el [calendario de la secretaria](/administracion/calendario-de-la-secretaria). Agenda, cambia y cancela siempre desde MiConsultorio.
+Las citas también aparecen en el [calendario de la secretaria](/administracion/calendario-de-la-secretaria). Agenda, cambia y cancela siempre desde Mi Consultorio.

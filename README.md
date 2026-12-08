@@ -1,6 +1,6 @@
-# Manual de usuario de MiConsultorio
+# Manual de usuario de Mi Consultorio
 
-Manual de usuario del sistema **MiConsultorio**, hecho con [Docusaurus](https://docusaurus.io/) 3. Está escrito en español y explica cada pantalla y cada función, con capturas.
+Manual de usuario del sistema **Mi Consultorio**, hecho con [Docusaurus](https://docusaurus.io/) 3. Está escrito en español y explica cada pantalla y cada función, con capturas.
 
 ## Cómo verlo
 
@@ -62,7 +62,8 @@ El manual es para el personal del consultorio, sin conocimientos técnicos: expl
 Cada página lleva, en este orden: una línea de para qué sirve (con la ruta del menú), **Quién puede hacerlo**, los pasos numerados y, si hace falta, un aviso corto.
 
 - Se habla de **tú**, con verbos en imperativo y frases cortas.
-- Los **botones, pestañas y campos** van en **negrita**, tal como se ven en pantalla. Las rutas del menú, con ▸: **Operación ▸ Caja**.
+- Los **botones, pestañas y campos** van en **negrita**, tal como se ven en pantalla. Para decir cómo llegar a una pantalla se usan palabras: dirígete a **Caja**, en la sección **Operación** del menú.
+- Siempre que algo se pueda decir con palabras, no se usan símbolos ni flechas.
 - Pocos recuadros, con el título entre corchetes: `:::tip[Título]`, `:::info[Título]`, `:::warning[Título]`.
 - Cada captura lleva texto alternativo y un pie corto entre comillas. El manual la enmarca, la centra y permite ampliarla con un clic (`src/components/Captura/`):
 

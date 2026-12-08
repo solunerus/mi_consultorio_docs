@@ -10,13 +10,13 @@ import styles from './index.module.css';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
-  const imagen = useBaseUrl('/img/inicio/portada-tablero.webp');
+  const imagen = useBaseUrl('/img/inicio/principal_arriba.png');
   return (
     <header className={styles.heroBanner}>
       <div className={clsx('container', styles.heroGrid)}>
         <div className={styles.heroTexto}>
           <Heading as="h1" className={styles.heroTitulo}>
-            Manual de MiConsultorio
+            Manual de Mi Consultorio
           </Heading>
           <p className={styles.heroSubtitulo}>{siteConfig.tagline}</p>
           <p className={styles.heroDescripcion}>
@@ -33,7 +33,7 @@ function HomepageHeader() {
           </div>
         </div>
         <div className={styles.heroImagen}>
-          <img src={imagen} alt="Tablero de MiConsultorio con los doctores disponibles y las citas del día" />
+          <img src={imagen} alt="Consulta médica en la que se toman notas frente al paciente" />
         </div>
       </div>
     </header>
@@ -45,7 +45,7 @@ function Desarrollo() {
     <section className={styles.desarrollo}>
       <div className="container">
         <p className={styles.desarrolloTexto}>
-          MiConsultorio fue desarrollado por <strong>Soluciones Nerus</strong>. Este manual forma
+          Mi Consultorio fue desarrollado por <strong>Soluciones Nerus</strong>. Este manual forma
           parte de su documentación.
         </p>
         <Link className={styles.desarrolloEnlace} href="https://www.nerus.com.mx">

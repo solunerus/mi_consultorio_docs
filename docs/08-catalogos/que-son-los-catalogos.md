@@ -34,6 +34,6 @@ El Administrador puede editarlos todos. En los catálogos del Médico, solo el A
 | **Nuevo** | Agrega un registro. Llena los campos con * y haz clic en **Guardar**. |
 | **Editar** | Corrige sus datos. |
 | **Ficha** | Muestra el detalle. |
-| **Inactivar** / **Activar** | Deja de ofrecerlo en los formularios, o lo recupera. El historial no cambia. |
+| **Inactivar** o **Activar** | Deja de ofrecerlo en los formularios, o lo recupera. El historial no cambia. |
 
 Para encontrar un registro, usa [el buscador de la lista](/primeros-pasos/conocer-la-pantalla#las-listas).

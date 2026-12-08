@@ -6,7 +6,7 @@ description: Crear las cuentas del personal, darles perfil e inactivarlas.
 
 # Usuarios
 
-Las cuentas de las personas que usan el sistema. Entra por **Administración ▸ Usuarios**.
+Las cuentas de las personas que usan el sistema. Para entrar, dirígete a **Usuarios**, en la sección **Administración** del menú.
 
 **Quién puede hacerlo:** el Administrador. El perfil Administración puede ver, activar e inactivar.
 

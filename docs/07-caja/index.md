@@ -7,7 +7,7 @@ description: Cobrar consultas en efectivo, cancelar un cobro e imprimir el corte
 
 # Cobrar consultas
 
-Aquí se cobran las consultas, en efectivo. Entra por **Operación ▸ Caja**.
+Aquí se cobran las consultas, en efectivo. Para entrar, dirígete a **Caja**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción y Administrador cobran y cancelan. Administración puede ver e imprimir.
 

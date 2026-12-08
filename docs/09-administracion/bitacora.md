@@ -6,7 +6,7 @@ description: Consultar quién hizo qué y cuándo.
 
 # Bitácora
 
-El registro de entradas al sistema y cambios de información. Entra por **Consultas ▸ Bitácora**.
+El registro de entradas al sistema y cambios de información. Para entrar, dirígete a **Bitácora**, en la sección **Consultas** del menú.
 
 **Quién puede hacerlo:** Administración, Consulta y Administrador.
 

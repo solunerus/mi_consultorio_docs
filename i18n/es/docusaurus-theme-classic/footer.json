@@ -48,7 +48,7 @@
     "description": "The label of footer link with label=Glosario linking to /ayuda/glosario"
   },
   "copyright": {
-    "message": "Manual de usuario de MiConsultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © 2026 Soluciones Nerus. Hecho con Docusaurus.",
+    "message": "Manual de usuario de Mi Consultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © 2026 Soluciones Nerus. Hecho con Docusaurus.",
     "description": "The footer copyright"
   },
   "link.title.Soluciones Nerus": {

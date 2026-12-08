@@ -6,7 +6,7 @@ description: Las vacunas que se registran en la cartilla.
 
 # Vacunas
 
-Las vacunas que se pueden registrar en la [cartilla](/expediente/cartilla-de-vacunacion). Entra por **Catálogos ▸ Vacunas**, o con el botón **Catálogo** de la cartilla.
+Las vacunas que se pueden registrar en la [cartilla](/expediente/cartilla-de-vacunacion). Para entrar, dirígete a **Vacunas**, en la sección **Catálogos** del menú, o usa el botón **Catálogo** de la cartilla.
 
 **Quién puede hacerlo:** Médico y Administrador.
 

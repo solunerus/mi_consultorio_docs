@@ -36,20 +36,20 @@ description: Qué hacer ante las situaciones más comunes.
 | Qué pasa | Qué hacer |
 |---|---|
 | La hora que necesito no está en la lista. | Usa **Otra hora**. |
-| Marqué **Llegó** por error. | **⋯ ▸ Deshacer llegada**. |
-| Pasé al paciente con el doctor equivocado. | **⋯ ▸ Regresar a la espera** y vuelve a pasarlo. |
+| Marqué **Llegó** por error. | Abre el botón de los tres puntos y escoge **Deshacer llegada**. |
+| Pasé al paciente con el doctor equivocado. | Abre el botón de los tres puntos y escoge **Regresar a la espera**. Después vuelve a pasarlo. |
 | Un doctor aparece ocupado y no atiende a nadie. | Quedó una consulta abierta. [Libéralo](/agenda/paciente-llega-y-pasa-a-consulta#liberar-al-doctor). |
 
 ## Impresos
 
 | Qué pasa | Qué hacer |
 |---|---|
-| No se abre el documento. | Permite las ventanas emergentes de MiConsultorio. |
+| No se abre el documento. | Permite las ventanas emergentes de Mi Consultorio. |
 | Me envía a **Empresa** con un aviso. | Faltan los [datos del consultorio](/catalogos/empresa). |
 | **Imprimir receta** está apagado. | Esa consulta no tiene medicamentos. |
 
 ## La pantalla no responde
 
-Recarga la página con **Ctrl+Shift+R** (en Mac, **Cmd+Shift+R**).
+Recarga la página pulsando al mismo tiempo las teclas **Ctrl**, **Shift** y **R** (en Mac, **Cmd**, **Shift** y **R**).
 
 Si el problema sigue, avisa a quien da soporte: di qué pantalla era, qué estabas haciendo y qué mensaje apareció. Una captura de pantalla ayuda mucho.

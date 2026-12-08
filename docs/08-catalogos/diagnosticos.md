@@ -6,7 +6,7 @@ description: Los diagnósticos que se escogen en la consulta.
 
 # Diagnósticos
 
-La lista de diagnósticos que el doctor escoge en la [consulta](/consulta/nueva-consulta). Entra por **Catálogos ▸ Diagnósticos**.
+La lista de diagnósticos que el doctor escoge en la [consulta](/consulta/nueva-consulta). Para entrar, dirígete a **Diagnósticos**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Médico y Administrador.
 

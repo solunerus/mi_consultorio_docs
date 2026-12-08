@@ -31,14 +31,14 @@ Usa **Todos los doctores** para ver los de uno solo y **Buscar paciente** para e
 
 Dos avisos que conviene mirar:
 
-- **Debió llegar hace…**: pasó la hora y el paciente no ha llegado.
-- **Debe $…**: tiene un pago pendiente en [Caja](/caja).
+- **Debió llegar hace** (con los minutos): pasó la hora y el paciente no ha llegado.
+- **Debe** (con la cantidad): tiene un pago pendiente en [Caja](/caja).
 
 ## Los botones de cada cita
 
 El botón principal cambia según el momento: **Llegó**, **Pasar a consulta**, **Abrir la consulta** o **Ver resumen**. Consulta [cómo usarlos](./paciente-llega-y-pasa-a-consulta).
 
-El botón **⋯** tiene las demás opciones.
+El botón de los tres puntos tiene las demás opciones.
 
 ![Menú de opciones de una cita](./img/hoy-mas.png "Más opciones de la cita")
 

@@ -7,48 +7,48 @@ import styles from './styles.module.css';
 const FeatureList = [
   {
     title: 'Expediente del paciente',
-    image: '/img/inicio/pacientes.webp',
-    alt: 'Resumen de un paciente con sus datos, alergias y accesos al expediente',
+    image: '/img/inicio/expediente_paciente.png',
+    alt: 'Estetoscopio y pluma sobre un expediente',
     to: '/pacientes',
     description:
       'Datos, historial de consultas, vacunas, hospitalizaciones y órdenes de cada paciente, reunidos en un solo resumen.',
   },
   {
     title: 'Consulta paso a paso',
-    image: '/img/inicio/consulta.webp',
-    alt: 'Primer paso de una consulta con los signos vitales',
+    image: '/img/inicio/consulta.png',
+    alt: 'Revisión de datos en una tableta durante una consulta',
     to: '/consulta',
     description:
       'Signos vitales, diagnóstico, receta e indicaciones, con cierre e impresión al terminar.',
   },
   {
     title: 'Agenda de citas',
-    image: '/img/inicio/agenda.webp',
-    alt: 'Agenda del día con las citas y los doctores disponibles',
+    image: '/img/inicio/agendar_citas.png',
+    alt: 'Anotación de una cita en un calendario',
     to: '/agenda',
     description:
       'Citas de hoy y de la semana, citas por confirmar y qué doctor está disponible.',
   },
   {
     title: 'Documentos impresos',
-    image: '/img/inicio/impresos.webp',
-    alt: 'Receta del paciente en formato PDF',
+    image: '/img/inicio/impresiones_documentos.png',
+    alt: 'Una impresora entregando documentos',
     to: '/impresos/imprimir-documentos',
     description:
       'Receta, consulta, historial, cartilla, órdenes y corte de caja en PDF, listos para imprimir.',
   },
   {
     title: 'Catálogos',
-    image: '/img/inicio/catalogos.webp',
-    alt: 'Catálogo de medicamentos con sus acciones',
+    image: '/img/inicio/catalogos_imagen.png',
+    alt: 'Carpetas y documentos ordenados en una computadora',
     to: '/catalogos',
     description:
       'Doctores, medicamentos, diagnósticos, vacunas y demás listas que alimentan al sistema.',
   },
   {
     title: 'Usuarios y permisos',
-    image: '/img/inicio/administracion.webp',
-    alt: 'Lista de usuarios del sistema',
+    image: '/img/inicio/usuarios_permisos.png',
+    alt: 'Fichas de personas revisadas en una computadora',
     to: '/administracion',
     description:
       'Cuentas de quienes usan el sistema, perfiles con permisos y bitácora de lo que se hace.',
@@ -66,7 +66,7 @@ function Feature({title, image, alt, to, description}) {
             {title}
           </Heading>
           <p className={styles.cardText}>{description}</p>
-          <span className={styles.cardLink}>Ver en el manual →</span>
+          <span className={styles.cardLink}>Ver en el manual</span>
         </div>
       </Link>
     </div>

@@ -20,5 +20,5 @@ Entra con **Buscar paciente** desde el tablero.
 - Si no existe, haz clic en **Nuevo** para [registrarlo](./nuevo-paciente).
 
 :::tip[El menú Pacientes abre el último paciente]
-**Operación ▸ Pacientes** muestra al último paciente con el que trabajaste. Para ver la lista, usa **Buscar paciente**.
+Al entrar a **Pacientes**, en la sección **Operación** del menú, ves al último paciente con el que trabajaste. Para ver la lista, usa **Buscar paciente**.
 :::

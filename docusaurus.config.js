@@ -1,12 +1,12 @@
 // @ts-check
-// Configuración del manual de usuario de MiConsultorio.
+// Configuración del manual de usuario de Mi Consultorio.
 // Referencia: https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Manual de MiConsultorio',
+  title: 'Mi Consultorio',
   tagline: 'Guía paso a paso para usar el sistema del consultorio',
   favicon: 'img/favicon.svg',
   // Tarjeta que se ve al compartir el enlace del manual.
@@ -61,7 +61,7 @@ const config = {
     [
       // Buscador que funciona sin servidor externo.
       '@easyops-cn/docusaurus-search-local',
-      /** @type {import('@easyops-cn/docusaurus-search-local').PluginOptions} */
+      /** @satisfies {import('@easyops-cn/docusaurus-search-local').PluginOptions} */
       ({
         hashed: true,
         language: ['es'],
@@ -91,9 +91,9 @@ const config = {
         maxHeadingLevel: 3,
       },
       navbar: {
-        title: 'MiConsultorio · Manual',
+        title: 'Mi Consultorio',
         logo: {
-          alt: 'MiConsultorio',
+          alt: 'Mi Consultorio',
           src: 'img/logo-claro.png',
           srcDark: 'img/logo-oscuro.png',
         },
@@ -151,7 +151,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Manual de usuario de MiConsultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © ${new Date().getFullYear()} Soluciones Nerus. Hecho con Docusaurus.`,
+        copyright: `Manual de usuario de Mi Consultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © ${new Date().getFullYear()} Soluciones Nerus. Hecho con Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,

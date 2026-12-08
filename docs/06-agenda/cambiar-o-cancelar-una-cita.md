@@ -10,7 +10,7 @@ description: Mover una cita, agendar un sobrecupo o cancelarla.
 
 ## Cambiar la hora o el doctor
 
-1. En **Hoy**, abre **⋯ ▸ Cambiar hora o doctor**. En **Semana**, haz clic en **Cambiar**.
+1. En **Hoy**, abre el botón de los tres puntos y escoge **Cambiar hora o doctor**. En **Semana**, haz clic en **Cambiar**.
 2. Escoge el nuevo doctor, día u hora.
 3. Haz clic en **Guardar cambio**.
 
@@ -30,7 +30,7 @@ Es una cita encimada a propósito, por ejemplo una urgencia.
 ## Cancelar una cita
 
 1. Busca la cita:
-   - En **Hoy**, **⋯ ▸ Cancelar cita…**
+   - En **Hoy**, abre el botón de los tres puntos y escoge **Cancelar cita**.
    - En **Semana**, **Cancelar**.
    - En **Por confirmar**, abre **Escoger hora** y haz clic en **Cancelar**.
 2. Escribe el **Motivo**.

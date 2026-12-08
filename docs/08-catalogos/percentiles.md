@@ -6,7 +6,7 @@ description: Las tablas de referencia de la gráfica de medidas.
 
 # Percentiles
 
-Tablas de peso, talla y perímetro cefálico por edad y sexo. Con ellas la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal. Entra por **Catálogos ▸ Percentiles**.
+Tablas de peso, talla y perímetro cefálico por edad y sexo. Con ellas la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal. Para entrar, dirígete a **Percentiles**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** el Administrador captura; Médico y Consulta ven.
 

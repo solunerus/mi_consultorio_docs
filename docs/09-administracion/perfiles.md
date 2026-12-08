@@ -6,7 +6,7 @@ description: Cambiar qué puede hacer cada perfil y a quién se le asigna.
 
 # Perfiles
 
-Un perfil define qué puede ver y hacer una persona. Entra por **Administración ▸ Perfiles**.
+Un perfil define qué puede ver y hacer una persona. Para entrar, dirígete a **Perfiles**, en la sección **Administración** del menú.
 
 **Quién puede hacerlo:** Administrador. Consulta antes [qué incluye cada perfil](/primeros-pasos/perfiles-y-permisos).
 
@@ -23,10 +23,10 @@ Un perfil define qué puede ver y hacer una persona. Entra por **Administración
 ## Cambiar permisos
 
 1. Haz clic en **Permisos**.
-2. Marca lo que ese perfil puede hacer en cada pantalla. El signo **›** muestra más detalle.
+2. Marca lo que ese perfil puede hacer en cada pantalla. Las pantallas que tienen una flecha a la izquierda muestran más detalle al hacer clic.
 3. Haz clic en **Guardar**.
 
-Atajos: **Copiar permisos de…**, **Marcar todo** y **Quitar todo**. Al dar cualquier acción también se da **Ver**.
+Atajos: **Copiar permisos de** otro perfil, **Marcar todo** y **Quitar todo**. Al dar cualquier acción también se da **Ver**.
 
 ![Tabla de permisos de un perfil](./img/perfil-permisos.png "Permisos del perfil Médico")
 

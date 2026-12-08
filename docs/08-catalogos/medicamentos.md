@@ -6,7 +6,7 @@ description: Los medicamentos que se pueden recetar, con sus presentaciones y do
 
 # Medicamentos
 
-Cada medicamento tiene presentaciones (gotas, jarabe…) y cada presentación sus dosis. Entra por **Catálogos ▸ Medicamentos**.
+Cada medicamento tiene presentaciones (como gotas o jarabe) y cada presentación sus dosis. Para entrar, dirígete a **Medicamentos**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Médico y Administrador.
 

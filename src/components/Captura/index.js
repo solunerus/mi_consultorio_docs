@@ -32,7 +32,7 @@ function Ampliada({src, alt, ancho, cerrar}) {
   return createPortal(
     <div className={styles.fondo} role="dialog" aria-modal="true" aria-label={alt} onClick={cerrar}>
       <button ref={botonCerrar} type="button" className={styles.cerrar} onClick={cerrar}>
-        Cerrar ✕
+        Cerrar
       </button>
       <img className={styles.imagenAmpliada} src={src} alt={alt} style={{width: ancho || undefined}} />
     </div>,

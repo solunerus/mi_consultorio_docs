@@ -6,7 +6,7 @@ description: Registrar las visitas de los representantes de laboratorios.
 
 # Visitas de representantes
 
-Registro de las visitas de laboratorios y farmacéuticas. Entra por **Operación ▸ Visitas Representantes**.
+Registro de las visitas de laboratorios y farmacéuticas. Para entrar, dirígete a **Visitas Representantes**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador registran y editan. Médico y Consulta solo ven.
 

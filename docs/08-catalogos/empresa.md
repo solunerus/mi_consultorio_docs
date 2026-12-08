@@ -6,7 +6,7 @@ description: Los datos y logos del consultorio que salen en los impresos.
 
 # Empresa
 
-Los datos de tu consultorio que salen en los documentos impresos. Entra por **Catálogos ▸ Empresa**.
+Los datos de tu consultorio que salen en los documentos impresos. Para entrar, dirígete a **Empresa**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Administración y Administrador.
 
