@@ -33,7 +33,7 @@ const FeatureList = [
     title: 'Documentos impresos',
     image: '/img/inicio/impresos.webp',
     alt: 'Receta del paciente en formato PDF',
-    to: '/impresos',
+    to: '/impresos/imprimir-documentos',
     description:
       'Receta, consulta, historial, cartilla, órdenes y corte de caja en PDF, listos para imprimir.',
   },

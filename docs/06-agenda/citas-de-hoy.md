@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 title: Citas de hoy
 description: Cómo leer la pestaña Hoy de la Agenda.
 ---

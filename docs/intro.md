@@ -18,6 +18,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 **MiConsultorio** reúne el trabajo diario del consultorio: expedientes de pacientes, consultas y recetas, agenda de citas, cobros e impresos.
 
+¿Es tu primera vez? Mira [un día en el consultorio](/un-dia-en-el-consultorio): el recorrido de una visita y quién hace cada cosa.
+
 ## ¿Qué quieres hacer?
 
 <div className="tarjetas">

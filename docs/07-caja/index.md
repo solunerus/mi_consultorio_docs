@@ -1,10 +1,11 @@
 ---
 sidebar_position: 8
-title: Caja
+title: Cobrar consultas
+sidebar_label: Caja
 description: Cobrar consultas en efectivo, cancelar un cobro e imprimir el corte.
 ---
 
-# Caja
+# Cobrar consultas
 
 Aquí se cobran las consultas, en efectivo. Entra por **Operación ▸ Caja**.
 

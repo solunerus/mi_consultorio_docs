@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 5
 title: El paciente llega y pasa a consulta
 description: Registrar la llegada, pasar al paciente con el doctor y liberar al doctor.
 ---
@@ -32,7 +32,7 @@ El doctor recibe el aviso en su pantalla y abre la consulta con **Abrir la consu
 
 Si pasó por error, usa **⋯ ▸ Regresar a la espera**.
 
-## Marcar «No asistió»
+## Marcar *No asistió*
 
 1. En la cita, abre **⋯ ▸ Marcar que no asistió**.
 2. Haz clic en **Sí, no asistió**.

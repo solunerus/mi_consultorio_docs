@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 2
 title: Nueva cita
 description: Agendar una cita directa, con día y hora.
 ---

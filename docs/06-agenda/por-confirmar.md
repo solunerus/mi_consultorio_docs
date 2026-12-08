@@ -1,12 +1,12 @@
 ---
-sidebar_position: 4
-title: Por confirmar
+sidebar_position: 3
+title: Confirmar citas
 description: Ponerle día y hora a las citas que el doctor sugirió.
 ---
 
-# Por confirmar
+# Confirmar citas
 
-Cuando el doctor sugiere una próxima cita al terminar la consulta, llega aquí para que se le ponga hora.
+Cuando el doctor sugiere una próxima cita al terminar la consulta, llega a la pestaña **Por confirmar** de la Agenda para que se le ponga hora.
 
 ![Lista de citas por confirmar](./img/por-confirmar.png "Citas por confirmar")
 

@@ -113,3 +113,18 @@
 [data-theme='dark'] .portada-logo img.portada-logo-oscuro {
   display: block;
 }
+
+/* Menú lateral: los títulos de grupo se distinguen de las secciones. */
+.menu-grupo:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.menu-grupo > .menu__list-item-collapsible > .menu__link {
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.menu-grupo > .menu__list {
+  padding-left: 0;
+}

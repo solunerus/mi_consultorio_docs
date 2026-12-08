@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+sidebar_label: Impresos
 title: Imprimir documentos
 description: Qué se puede imprimir y desde dónde.
 ---

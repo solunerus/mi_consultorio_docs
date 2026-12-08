@@ -38,6 +38,6 @@ Es una cita encimada a propósito, por ejemplo una urgencia.
 
 ![Ventana para cancelar una cita](./img/cancelar.png "Cancelar cita")
 
-:::info[Cancelar o «No asistió»]
+:::info[Cancelar o *No asistió*]
 **Cancela** cuando la cita se da de baja antes. Si el paciente no llegó, marca [que no asistió](./paciente-llega-y-pasa-a-consulta#marcar-no-asistió).
 :::
