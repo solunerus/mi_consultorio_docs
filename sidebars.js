@@ -1,4 +1,4 @@
-// Menú lateral del manual: cuatro grupos, en el orden en que se necesitan.
+// Menú lateral del manual: tres grupos, en el orden en que se necesitan.
 // Aquí viven el nombre, el orden y la descripción de cada sección. Dentro de una sección,
 // las páginas se ordenan con `sidebar_position` en el encabezado de cada una.
 // Referencia: https://docusaurus.io/docs/sidebar
@@ -71,6 +71,7 @@ const sidebars = {
         'Atender una consulta, revisar la historia clínica y llevar vacunas, hospitalizaciones y órdenes de estudios.',
         carpetas('04-consulta', '05-expediente'),
       ),
+      'impresos/imprimir-documentos',
       'caja/index',
       'visitas-de-representantes/index',
     ]),
@@ -88,11 +89,6 @@ const sidebars = {
         carpetas('09-administracion'),
       ),
     ]),
-    grupo(
-      'Consulta rápida',
-      ['impresos/imprimir-documentos', 'ayuda/solucion-de-problemas'],
-      portadilla('Consulta rápida', '/ayuda', 'Los documentos que se imprimen y qué hacer ante un problema.'),
-    ),
   ],
 };
 

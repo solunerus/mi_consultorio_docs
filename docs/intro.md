@@ -45,9 +45,9 @@ Para abrir la página que explica una tarea, haz clic en la que necesites.
     <strong>Cobrar una consulta</strong>
     Pagos pendientes y corte de caja.
   </Link>
-  <Link to="/ayuda/solucion-de-problemas">
-    <strong>Algo no funciona</strong>
-    Dudas y problemas comunes.
+  <Link to="/impresos/imprimir-documentos">
+    <strong>Imprimir documentos</strong>
+    Receta, historial y corte de caja.
   </Link>
 </div>
 

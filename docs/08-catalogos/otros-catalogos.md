@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 title: Administrar otros catálogos
 sidebar_label: Otros catálogos
 description: Precios, tipos, hospitales, médicos externos, análisis, representantes e indicaciones.

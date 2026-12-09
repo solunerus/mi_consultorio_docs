@@ -18,6 +18,7 @@ Esta tabla muestra dónde se usa cada uno y qué perfil puede editarlo:
 | [Diagnósticos](./diagnosticos) | Consulta | Médico |
 | [Vacunas](./vacunas) | Cartilla | Médico |
 | [Percentiles](./percentiles) | Gráfica de medidas | Administrador |
+| [Ponderador](./ponderador) | Solo consulta | Administrador |
 | [Precios](./otros-catalogos#precios) | Costo de la consulta | Administración |
 | [Tipo de pacientes](./otros-catalogos#tipos-de-paciente) | Datos del paciente | Administración |
 | [Tipo de visita](./otros-catalogos#tipos-de-visita) | Consulta | Administración |

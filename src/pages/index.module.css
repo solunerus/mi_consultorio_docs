@@ -76,17 +76,63 @@
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
 }
 
-/* Franja que cita a la empresa que desarrolló el sistema. */
+/* Franja con las tecnologías del sistema y la empresa que lo desarrolló. */
 .desarrollo {
-  padding: 2rem 0 2.5rem;
+  padding: 3rem 0 2.5rem;
   text-align: center;
   border-top: 1px solid var(--ifm-color-emphasis-200);
   background-color: var(--ifm-color-emphasis-100);
 }
 
-.desarrolloTexto {
+.desarrolloTitulo {
   margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.desarrolloIntro {
+  margin: 0 0 2rem;
   font-size: 1.05rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Una columna por tecnología; si hay más de tres, las filas se centran. */
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem 3rem;
+  margin-bottom: 2.5rem;
+}
+
+.tecnologia {
+  flex: 0 1 340px;
+}
+
+.tecnologiaImagen {
+  display: block;
+  width: auto;
+  height: 190px;
+  max-width: 100%;
+  margin: 0 auto 1.25rem;
+  object-fit: contain;
+}
+
+.tecnologiaTitulo {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.tecnologiaTexto {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.desarrolloAutor {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ifm-color-emphasis-700);
 }
 
 .desarrolloEnlace {

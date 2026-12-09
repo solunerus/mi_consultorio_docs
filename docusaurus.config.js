@@ -106,7 +106,6 @@ const config = {
           },
           {to: '/primeros-pasos', label: 'Primeros pasos', position: 'left'},
           {to: '/agenda', label: 'Agenda', position: 'left'},
-          {to: '/ayuda', label: 'Ayuda', position: 'left'},
           {
             href: 'https://www.nerus.com.mx',
             label: 'Soluciones Nerus',
@@ -133,12 +132,6 @@ const config = {
               {label: 'Consulta', to: '/consulta'},
               {label: 'Agenda', to: '/agenda'},
               {label: 'Caja', to: '/caja'},
-            ],
-          },
-          {
-            title: 'Ayuda',
-            items: [
-              {label: 'Solución de problemas', to: '/ayuda/solucion-de-problemas'}
             ],
           },
           {

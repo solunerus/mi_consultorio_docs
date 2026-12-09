@@ -40,17 +40,66 @@ function HomepageHeader() {
   );
 }
 
+// Cada columna explica una tecnología sin tecnicismos. Para agregar o quitar una,
+// basta con añadir o borrar un elemento de esta lista (y su imagen en static/img/inicio).
+const Tecnologias = [
+  {
+    titulo: 'Programado con Elixir',
+    imagen: '/img/inicio/icono_elixir.png',
+    alt: 'Logotipo de Elixir',
+    descripcion:
+      'Elixir y su herramienta Phoenix están hechos para atender a muchas personas al mismo tiempo, algo útil cuando recepción, doctores y caja trabajan a la vez.',
+  },
+  {
+    titulo: 'Pantallas que se actualizan solas',
+    imagen: '/img/inicio/icono_phoenix_framework.svg',
+    alt: 'Logotipo de Phoenix LiveView',
+    descripcion:
+      'Phoenix LiveView actualiza lo que ves en pantalla sin recargar la página, para que trabajes de forma fluida.',
+  },
+  {
+    titulo: 'Información guardada en PostgreSQL',
+    imagen: '/img/inicio/icono_postgresql.png',
+    alt: 'Logotipo de PostgreSQL',
+    descripcion:
+      'PostgreSQL es una base de datos abierta y muy usada. Ahí se guardan los pacientes, las consultas y las citas del consultorio.',
+  },
+];
+
+function Tecnologia({titulo, imagen, alt, descripcion}) {
+  const imagenUrl = useBaseUrl(imagen);
+  return (
+    <div className={styles.tecnologia}>
+      <img className={styles.tecnologiaImagen} src={imagenUrl} alt={alt} loading="lazy" />
+      <Heading as="h3" className={styles.tecnologiaTitulo}>
+        {titulo}
+      </Heading>
+      <p className={styles.tecnologiaTexto}>{descripcion}</p>
+    </div>
+  );
+}
+
 function Desarrollo() {
   return (
     <section className={styles.desarrollo}>
       <div className="container">
-        <p className={styles.desarrolloTexto}>
-          Mi Consultorio fue desarrollado por <strong>Soluciones Nerus</strong>. Este manual forma
-          parte de su documentación.
+        <Heading as="h2" className={styles.desarrolloTitulo}>
+          Con qué está hecho Mi Consultorio
+        </Heading>
+        <p className={styles.desarrolloIntro}>
+          El sistema usa tecnologías abiertas y muy conocidas.
         </p>
-        <Link className={styles.desarrolloEnlace} href="https://www.nerus.com.mx">
-          Conoce Soluciones Nerus
-        </Link>
+        <div className={styles.tecnologias}>
+          {Tecnologias.map((props) => (
+            <Tecnologia key={props.imagen} {...props} />
+          ))}
+        </div>
+        <p className={styles.desarrolloAutor}>
+          Mi Consultorio fue desarrollado por <strong>Soluciones Nerus</strong>.{' '}
+          <Link className={styles.desarrolloEnlace} href="https://www.nerus.com.mx">
+            Conoce más sobre Soluciones Nerus
+          </Link>
+        </p>
       </div>
     </section>
   );
