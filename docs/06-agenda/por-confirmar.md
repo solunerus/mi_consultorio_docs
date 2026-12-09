@@ -6,7 +6,7 @@ description: Ponerle día y hora a las citas que el doctor sugirió.
 
 # Confirmar citas
 
-Al terminar una consulta, el doctor puede sugerir el día de la próxima cita, pero sin hora. Esas citas llegan a la pestaña **Por confirmar** de la Agenda, donde se les pone la hora.
+Al terminar una consulta, el doctor puede sugerir el día de la próxima cita, pero sin hora. Esas citas llegan a la pestaña **Por confirmar** de la Agenda, donde les pones la hora.
 
 ![Lista de citas por confirmar](./img/por-confirmar.png "Citas por confirmar")
 
@@ -18,7 +18,7 @@ Para organizarte, puedes filtrar por **Atrasadas** (llevan dos días o más), **
 
 1. Haz clic en **Escoger hora**.
 2. Revisa el **Doctor**.
-3. **Escoge el día.** El número que aparece en cada día son sus horas libres. Arriba se muestra el día que sugirió el doctor.
+3. **Escoge el día.** El número que aparece en cada día son sus horas libres. Arriba ves el día que sugirió el doctor.
 4. **Escoge la hora.** Si hay una **Nota del doctor**, léela. Cuando necesites una hora que no está en la lista, escríbela en **Otra hora** y haz clic en **Usar esta hora**.
 5. **Confirma.** Haz clic en **Confirmar**.
 

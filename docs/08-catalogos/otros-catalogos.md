@@ -1,20 +1,21 @@
 ---
 sidebar_position: 8
-title: Otros catálogos
+title: Administrar otros catálogos
+sidebar_label: Otros catálogos
 description: Precios, tipos, hospitales, médicos externos, análisis, representantes e indicaciones.
 ---
 
-# Otros catálogos
+# Administrar otros catálogos
 
 Estos catálogos son más sencillos y se manejan [igual que los demás](./que-son-los-catalogos#cómo-se-manejan). Aquí se explica para qué sirve cada uno y lo que tiene de particular.
 
 ## Precios
 
-Son los precios de las consultas, cada uno con su **Descripción** y su **Costo**. Se pueden editar, pero no inactivar.
+Son los precios de las consultas, cada uno con su **Descripción** y su **Costo**. Puedes editarlos, pero no inactivarlos.
 
 ## Tipos de paciente
 
-Sirven para clasificar a los pacientes. Se capturan con **Descripción** y **Abrevia** (hasta 3 letras). Marca **Consulta sin costo** en el tipo que corresponde a los pacientes a quienes no se les cobra.
+Sirven para clasificar a los pacientes. Captúralos con **Descripción** y **Abrevia** (hasta 3 letras). Marca **Consulta sin costo** en el tipo que corresponde a los pacientes a quienes no se les cobra.
 
 ![Formulario de tipo de paciente con la opción de consulta sin costo](./img/tipo-paciente-nuevo.png "Tipo de paciente")
 
@@ -37,7 +38,7 @@ Son los laboratorios, gabinetes de rayos X y especialistas a quienes se envía a
 
 ## Análisis
 
-Son los estudios que se pueden pedir en una [orden](/expediente/ordenes). En **Corto** escoge **RX** si es de radiología o **Laboratorio** si es de laboratorio: así aparece en la orden correcta.
+Son los estudios que puedes pedir en una [orden](/expediente/ordenes). En **Corto** escoge **RX** si es de radiología o **Laboratorio** si es de laboratorio: así aparece en la orden correcta.
 
 ![Formulario de un análisis con Descripción y la lista Corto](./img/analisis-nuevo.png "Nuevo análisis")
 
@@ -47,7 +48,7 @@ En Análisis el botón es **Eliminar** y borra el registro.
 
 ## Representantes
 
-Son quienes visitan el consultorio de parte de los laboratorios. Se escogen al registrar una [visita](/visitas-de-representantes).
+Son quienes visitan el consultorio de parte de los laboratorios. Los escoges al registrar una [visita](/visitas-de-representantes).
 
 ## Indicaciones
 

@@ -1,12 +1,13 @@
 ---
 sidebar_position: 3
-title: Doctores
+title: Administrar los doctores
+sidebar_label: Doctores
 description: Los doctores del consultorio (catálogo Atendió).
 ---
 
-# Doctores
+# Administrar los doctores
 
-Aquí se registran los doctores que atienden en el consultorio. Son los nombres que después aparecen para escoger en las citas y las consultas. Para entrar, dirígete a **Atendió**, en la sección **Catálogos** del menú.
+Aquí registras a los doctores que atienden en el consultorio. Sus nombres aparecen después para escoger en las citas y las consultas. Para entrar, dirígete a **Atendió**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Administración y Administrador.
 

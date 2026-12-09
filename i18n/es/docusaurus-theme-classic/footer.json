@@ -43,10 +43,6 @@
     "message": "Solución de problemas",
     "description": "The label of footer link with label=Solución de problemas linking to /ayuda/solucion-de-problemas"
   },
-  "link.item.label.Glosario": {
-    "message": "Glosario",
-    "description": "The label of footer link with label=Glosario linking to /ayuda/glosario"
-  },
   "copyright": {
     "message": "Manual de usuario de Mi Consultorio, sistema desarrollado por Soluciones Nerus. Los datos de las imágenes son de ejemplo.<br />Copyright © 2026 Soluciones Nerus. Hecho con Docusaurus.",
     "description": "The footer copyright"

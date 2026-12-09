@@ -1,12 +1,13 @@
 ---
 sidebar_position: 1
-title: Nueva consulta
+title: Registrar una consulta
+sidebar_label: Nueva consulta
 description: Cómo registrar una consulta y dejar la próxima cita.
 ---
 
-# Nueva consulta
+# Registrar una consulta
 
-Aquí se registra la atención de un paciente. Se llena en tres pasos, en este orden: **Consulta** (cómo llegó y qué tiene), **Receta** (lo que debe tomar) y **Cierre** (próxima cita, precio e indicaciones).
+Aquí registras la atención de un paciente. Lo haces en tres pasos, en este orden: **Consulta** (cómo llegó y qué tiene), **Receta** (lo que debe tomar) y **Cierre** (próxima cita, precio e indicaciones).
 
 **Quién puede hacerlo:** Médico y Administrador.
 
@@ -54,16 +55,16 @@ Por último, indica lo que sigue y guarda la consulta.
 
 ![Tercer paso: próxima cita, precio e indicaciones](./img/consulta-paso3.png "Paso 3: próxima cita, precio e indicaciones.")
 
-## Después de guardar
+## Qué pasa después de guardar
 
-Al guardar, la información llega sola a donde se necesita:
+Al guardar, la información llega sola a donde la necesitas:
 
 - La consulta queda en el expediente y puedes [imprimir la receta](/impresos/imprimir-documentos).
-- Si tiene costo, queda en [Caja](/caja) como pago pendiente, para que se cobre. En pacientes de cortesía el precio es $0.
+- Si tiene costo, queda en [Caja](/caja) como pago pendiente, para cobrarlo. En pacientes de cortesía el precio es $0.
 - Si pediste próxima cita, la secretaria la recibe en [Por confirmar](/agenda/por-confirmar).
 
 :::warning[Nada se guarda hasta el final]
-La consulta se registra hasta que haces clic en **Guardar consulta**. Si la abriste por error, usa **Cancelar** (arriba a la derecha) para que el doctor vuelva a aparecer disponible.
+El sistema registra la consulta solo cuando haces clic en **Guardar consulta**. Si la abriste por error, usa **Cancelar** (arriba a la derecha) para que el doctor vuelva a aparecer disponible.
 :::
 
 :::info[Si no puedes abrir la consulta]

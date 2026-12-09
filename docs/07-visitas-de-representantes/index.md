@@ -1,12 +1,13 @@
 ---
 sidebar_position: 9
-title: Visitas de representantes
+title: Registrar las visitas de representantes
+sidebar_label: Visitas de representantes
 description: Registrar las visitas de los representantes de laboratorios.
 ---
 
-# Visitas de representantes
+# Registrar las visitas de representantes
 
-Aquí se lleva el registro de las visitas de laboratorios y farmacéuticas: quién vino, cuándo y qué dejó o presentó. Para entrar, dirígete a **Visitas Representantes**, en la sección **Operación** del menú.
+Aquí llevas el registro de las visitas de laboratorios y farmacéuticas: quién vino, cuándo y qué dejó o presentó. Para entrar, dirígete a **Visitas Representantes**, en la sección **Operación** del menú.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador registran y editan. Médico y Consulta solo ven.
 

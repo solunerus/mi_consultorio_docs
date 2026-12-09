@@ -1,12 +1,13 @@
 ---
 sidebar_position: 5
-title: El paciente llega y pasa a consulta
+title: Recibir al paciente y pasarlo a consulta
+sidebar_label: El paciente llega y pasa a consulta
 description: Registrar la llegada, pasar al paciente con el doctor y liberar al doctor.
 ---
 
-# El paciente llega y pasa a consulta
+# Recibir al paciente y pasarlo a consulta
 
-Desde que el paciente llega al consultorio hasta que lo recibe el doctor, todo se registra en la pestaña **Hoy** de la **Agenda**, en este orden: primero **Llegó**, después **Pasar a consulta** y al final **Abrir la consulta**, que lo hace el doctor.
+Desde que el paciente llega al consultorio hasta que lo recibe el doctor, todo lo registras en la pestaña **Hoy** de la **Agenda**, en este orden: primero **Llegó**, después **Pasar a consulta** y al final **Abrir la consulta**, que lo hace el doctor.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador.
 
@@ -70,5 +71,5 @@ A veces una consulta se queda abierta sin guardarse. Cuando pasan más de 2 hora
 ![Ventana para liberar al doctor](./img/liberar.png "Liberar al doctor")
 
 :::warning[La consulta no se guarda]
-Lo escrito en la consulta abierta se pierde. Si sí se atendió al paciente, el doctor debe registrarla de nuevo.
+El sistema descarta lo escrito en la consulta abierta. Si el doctor sí atendió al paciente, debe registrar la consulta de nuevo.
 :::

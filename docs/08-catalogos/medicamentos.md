@@ -1,10 +1,11 @@
 ---
 sidebar_position: 4
-title: Medicamentos
+title: Administrar los medicamentos
+sidebar_label: Medicamentos
 description: Los medicamentos que se pueden recetar, con sus presentaciones y dosis.
 ---
 
-# Medicamentos
+# Administrar los medicamentos
 
 Son los medicamentos que el doctor puede recetar. Cada uno tiene presentaciones (como gotas o jarabe) y cada presentación tiene sus dosis, así al hacer la receta basta con escogerlos. Para entrar, dirígete a **Medicamentos**, en la sección **Catálogos** del menú.
 
@@ -22,7 +23,7 @@ Son los medicamentos que el doctor puede recetar. Cada uno tiene presentaciones 
 
 ![Formulario de un medicamento con presentaciones y dosis](./img/medicamento-nuevo.png "Nuevo medicamento")
 
-Para guardar se necesita al menos una presentación, y cada una debe tener al menos una dosis.
+Para guardar, agrega al menos una presentación y, a cada una, al menos una dosis.
 
 ## Consultar o cambiar
 

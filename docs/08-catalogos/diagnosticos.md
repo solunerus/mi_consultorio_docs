@@ -1,10 +1,11 @@
 ---
 sidebar_position: 5
-title: Diagnósticos
+title: Administrar los diagnósticos
+sidebar_label: Diagnósticos
 description: Los diagnósticos que se escogen en la consulta.
 ---
 
-# Diagnósticos
+# Administrar los diagnósticos
 
 Es la lista de diagnósticos que el doctor escoge al registrar una [consulta](/consulta/nueva-consulta). Para entrar, dirígete a **Diagnósticos**, en la sección **Catálogos** del menú.
 

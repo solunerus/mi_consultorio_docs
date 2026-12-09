@@ -1,12 +1,13 @@
 ---
 sidebar_position: 3
-title: El resumen del paciente
+title: Usar el resumen del paciente
+sidebar_label: El resumen del paciente
 description: La pantalla desde donde se hace todo lo del paciente.
 ---
 
-# El resumen del paciente
+# Usar el resumen del paciente
 
-Es la pantalla principal de cada paciente: desde aquí se hace **todo lo relacionado con él**, sin tener que buscarlo otra vez en cada sección.
+Es la pantalla principal de cada paciente: desde aquí haces **todo lo relacionado con él**, sin tener que buscarlo otra vez en cada sección.
 
 ![Resumen del paciente con avisos, datos y accesos al expediente](./img/resumen.png "Resumen del paciente")
 
@@ -25,7 +26,7 @@ Para trabajar con su expediente, usa estos botones:
 | **Órdenes** | Pedir estudios de [rayos X y laboratorio](/expediente/ordenes). |
 | **Modificar datos** | [Corregir sus datos](./editar-e-inactivar). |
 
-## Historial de consultas
+## Revisar el historial de consultas
 
 Al final de la pantalla están sus consultas anteriores. Haz clic en **Ver más** en cualquiera de ellas para revisar los signos y la receta, imprimir la receta o abrir la consulta.
 

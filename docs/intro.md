@@ -22,7 +22,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## ¿Qué quieres hacer?
 
-Escoge la tarea que necesitas para ir a la página que la explica.
+Para abrir la página que explica una tarea, haz clic en la que necesites.
 
 <div className="tarjetas">
   <Link to="/primeros-pasos/iniciar-sesion">
@@ -58,8 +58,8 @@ Estas indicaciones te ayudarán a aprovechar mejor el manual:
 - Cada persona ve solo lo que su **perfil** permite, así que tu pantalla puede mostrar menos opciones que otras. Si no encuentras una pantalla o un botón, revisa [Perfiles y permisos](/primeros-pasos/perfiles-y-permisos).
 - Las palabras en **negrita** son botones, pestañas o campos, escritos tal como los verás en pantalla.
 - Cuando hay que ir a una pantalla, el manual te dice con palabras dónde está en el menú de la izquierda. Por ejemplo: dirígete a **Precios**, en la sección **Catálogos**.
-- Haz clic en cualquier imagen para verla en grande.
+- Para ver una imagen en grande, haz clic en ella.
 
 :::info[Los datos de las imágenes son de ejemplo]
-Los pacientes, doctores y teléfonos que aparecen en las imágenes son inventados y solo sirven como ejemplo.
+Los pacientes, doctores y teléfonos de las imágenes son ficticios y solo sirven de ejemplo.
 :::

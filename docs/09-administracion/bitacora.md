@@ -1,10 +1,11 @@
 ---
 sidebar_position: 3
-title: Bitácora
+title: Consultar la bitácora
+sidebar_label: Bitácora
 description: Consultar quién hizo qué y cuándo.
 ---
 
-# Bitácora
+# Consultar la bitácora
 
 Es el registro de las entradas al sistema y de los cambios de información, con quién los hizo y cuándo. Sirve para aclarar dudas, como saber quién modificó un dato. Para entrar, dirígete a **Bitácora**, en la sección **Consultas** del menú.
 
@@ -12,7 +13,7 @@ Es el registro de las entradas al sistema y de los cambios de información, con 
 
 ## Buscar un movimiento
 
-1. Escribe en **Buscar**, o abre **Avanzada** para filtrar por usuario o fecha.
+1. Escribe en **Buscar** o, para filtrar por usuario o fecha, abre **Avanzada**.
 
    ![Buscador de la bitácora y movimientos con quién y cuándo](./img/bitacora.png "Movimientos de la bitácora")
 

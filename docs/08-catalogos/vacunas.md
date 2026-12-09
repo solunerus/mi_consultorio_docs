@@ -1,12 +1,13 @@
 ---
 sidebar_position: 6
-title: Vacunas
+title: Administrar las vacunas
+sidebar_label: Vacunas
 description: Las vacunas que se registran en la cartilla.
 ---
 
-# Vacunas
+# Administrar las vacunas
 
-Es la lista de vacunas que después se pueden registrar en la [cartilla](/expediente/cartilla-de-vacunacion) de cada paciente. Para entrar, dirígete a **Vacunas**, en la sección **Catálogos** del menú, o usa el botón **Catálogo** de la cartilla.
+Es la lista de vacunas que después puedes registrar en la [cartilla](/expediente/cartilla-de-vacunacion) de cada paciente. Para entrar, dirígete a **Vacunas**, en la sección **Catálogos** del menú, o usa el botón **Catálogo** de la cartilla.
 
 **Quién puede hacerlo:** Médico y Administrador.
 

@@ -28,5 +28,5 @@ En esta lista también te sirven:
 - El botón **Nuevo**, para [registrar](./nuevo-paciente) a quien todavía no existe.
 
 :::tip[El menú Pacientes abre el último paciente]
-Al entrar a **Pacientes**, en la sección **Operación** del menú, el sistema muestra al último paciente con el que trabajaste siempre y cuando hayas realizado una consulta primero con ese paciente, esto es para que continúes donde te quedaste. Si buscas a otro, usa **Buscar paciente**.
+Al entrar a **Pacientes**, en la sección **Operación** del menú, el sistema abre al último paciente al que le registraste una consulta, para que continúes donde te quedaste. Si todavía no has registrado ninguna, abre el buscador. Para trabajar con otro paciente, usa **Buscar paciente**.
 :::

@@ -1,10 +1,11 @@
 ---
 sidebar_position: 2
-title: Perfiles
+title: Administrar los perfiles
+sidebar_label: Perfiles
 description: Cambiar qué puede hacer cada perfil y a quién se le asigna.
 ---
 
-# Perfiles
+# Administrar los perfiles
 
 Un perfil es un conjunto de permisos: define qué puede ver y hacer una persona. Para entrar, dirígete a **Perfiles**, en la sección **Administración** del menú.
 
@@ -17,7 +18,7 @@ Un perfil es un conjunto de permisos: define qué puede ver y hacer una persona.
 Así decides quiénes tienen un perfil:
 
 1. Haz clic en **Usuarios**.
-2. Toca a una persona para agregarla o quitarla.
+2. Haz clic en una persona para agregarla o quitarla.
 3. Haz clic en **Guardar**.
 
 ![Ventana para asignar usuarios a un perfil](./img/perfil-asignar.png "Usuarios del perfil")
@@ -30,7 +31,7 @@ Si un perfil necesita hacer algo más, o algo menos, puedes ajustarlo:
 2. Marca lo que ese perfil puede hacer en cada pantalla. Las pantallas que tienen una flecha a la izquierda muestran más detalle al hacer clic.
 3. Haz clic en **Guardar**.
 
-Para ir más rápido, usa **Copiar permisos de** otro perfil, **Marcar todo** o **Quitar todo**. Al dar cualquier acción también se da **Ver**.
+Para ir más rápido, usa **Copiar permisos de** otro perfil, **Marcar todo** o **Quitar todo**. Si marcas una acción, el sistema marca también **Ver**.
 
 ![Tabla de permisos de un perfil](./img/perfil-permisos.png "Permisos del perfil Médico")
 

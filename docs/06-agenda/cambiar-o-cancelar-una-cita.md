@@ -6,7 +6,7 @@ description: Mover una cita, agendar un sobrecupo o cancelarla.
 
 # Cambiar o cancelar una cita
 
-Los planes cambian. Aquí se explica cómo mover una cita, cómo agendar sobre una hora ocupada y cómo cancelar.
+Los planes cambian. Aquí aprendes a mover una cita, a agendar sobre una hora ocupada y a cancelarla.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador. El sobrecupo, solo Administración y Administrador.
 
@@ -22,13 +22,13 @@ Los planes cambian. Aquí se explica cómo mover una cita, cómo agendar sobre u
 
 3. Haz clic en **Guardar cambio**.
 
-La pantalla que se abre es igual a la de [confirmar una cita](./por-confirmar#confirmar-una-cita).
+Verás la misma pantalla que al [confirmar una cita](./por-confirmar#confirmar-una-cita).
 
-## Sobrecupo
+## Agendar un sobrecupo
 
-Es una cita que se encima a propósito sobre una hora ya ocupada, por ejemplo para atender una urgencia. Se hace al cambiar una cita o al [confirmarla](./por-confirmar#confirmar-una-cita).
+Es una cita que encimas a propósito sobre una hora ya ocupada, por ejemplo para atender una urgencia. Lo haces al cambiar una cita o al [confirmarla](./por-confirmar#confirmar-una-cita).
 
-Las horas ocupadas aparecen tachadas y no se pueden escoger, así que se escriben a mano:
+Las horas ocupadas aparecen tachadas y no puedes escogerlas, así que escribe la hora a mano:
 
 1. En **Otra hora**, escribe la hora ocupada y haz clic en **Usar esta hora**.
 2. Haz clic en **Guardar cambio** (o en **Confirmar**).

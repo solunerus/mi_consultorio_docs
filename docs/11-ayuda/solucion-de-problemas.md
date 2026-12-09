@@ -1,12 +1,13 @@
 ---
 sidebar_position: 1
-title: Solución de problemas
+title: Resolver problemas comunes
+sidebar_label: Solución de problemas
 description: Qué hacer ante las situaciones más comunes.
 ---
 
-# Solución de problemas
+# Resolver problemas comunes
 
-Antes de pedir ayuda, busca aquí tu caso. Las situaciones están agrupadas según lo que estabas haciendo.
+Antes de pedir ayuda, busca aquí tu caso. Las situaciones aparecen agrupadas según lo que estabas haciendo.
 
 ## Acceso
 

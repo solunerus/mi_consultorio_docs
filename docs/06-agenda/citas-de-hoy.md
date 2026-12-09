@@ -1,25 +1,26 @@
 ---
 sidebar_position: 4
-title: Citas de hoy
+title: Seguir las citas de hoy
+sidebar_label: Citas de hoy
 description: Cómo leer la pestaña Hoy de la Agenda.
 ---
 
-# Citas de hoy
+# Seguir las citas de hoy
 
 La pestaña **Hoy** te permite seguir el día de un vistazo: muestra las citas, en qué punto va cada paciente y si cada doctor está libre.
 
 ![Pestaña Hoy de la Agenda con las citas del día](./img/hoy.png "Pestaña Hoy")
 
-## Cómo va el día
+## Ver cómo va el día
 
 Arriba ves cuántas citas ya se atendieron y cuántas hay en cada estado: **Atendidas**, **En consulta**, **Esperando**, **Por llegar** y **No vino**. Las canceladas no se cuentan.
 
 ![Tarjeta Cómo va el día, con la barra de colores, las cantidades y el botón Ver por confirmar](./img/como-va.png "Cómo va el día")
 
-- Haz clic en un color de la barra para ver en la lista solo esas citas.
-- Si hay citas sin hora, **Ver por confirmar** te la muestra y te deja [confirmar](./por-confirmar) la cita.
+- Para ver en la lista solo esas citas, haz clic en un color de la barra.
+- Si hay citas sin hora, haz clic en **Ver por confirmar** para verlas y [confirmarlas](./por-confirmar).
 
-## La lista de citas
+## Usar la lista de citas
 
 Con las pestañas de la lista puedes ver solo lo que te interesa en cada momento:
 
@@ -44,7 +45,7 @@ Hay dos avisos que conviene revisar:
 
 ![Una cita con el aviso Debió llegar hace y otra con el aviso Debe](./img/avisos-renglon.png "Los dos avisos")
 
-## Los botones de cada cita
+## Usar los botones de cada cita
 
 Cada cita tiene un botón principal que cambia según el momento: **Llegó**, **Pasar a consulta**, **Abrir la consulta** o **Ver resumen**. Así tienes a la mano el siguiente paso. Consulta [cómo usarlos](./paciente-llega-y-pasa-a-consulta).
 
@@ -54,8 +55,8 @@ Las demás opciones están en el botón de los tres puntos.
 
 ![Menú de opciones de una cita](./img/hoy-mas.png "Más opciones de la cita")
 
-## Doctores ahora
+## Ver qué doctores están libres
 
-Debajo de la lista aparece cada doctor como **Disponible** o **En consulta**. Si alguien lo está esperando, también se indica.
+Debajo de la lista aparece cada doctor como **Disponible** o **En consulta**. Si alguien lo espera, también lo indica.
 
 ![Tarjeta Doctores ahora con un doctor disponible y otro en consulta](./img/doctores-ahora.png "Doctores ahora")

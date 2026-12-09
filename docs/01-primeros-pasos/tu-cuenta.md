@@ -1,10 +1,11 @@
 ---
 sidebar_position: 3
-title: Tu cuenta
+title: Cambiar tus datos y tu contraseña
+sidebar_label: Tu cuenta
 description: Cambiar tus datos, tu foto, tu correo y tu contraseña.
 ---
 
-# Tu cuenta
+# Cambiar tus datos y tu contraseña
 
 Aquí mantienes al día tus datos personales y la forma en que entras al sistema. Para abrirla, haz clic en tu foto, arriba a la derecha, y escoge **Configuración**.
 
@@ -21,6 +22,6 @@ Según lo que quieras cambiar, haz lo siguiente:
 
 ## Ver tu actividad
 
-Como opcion disponible tambien encontraremos la actividad, esta opción muestra lo que has hecho en el sistema y cuándo. Si ves algo que no reconoces, cambia tu contraseña y avisa al administrador.
+Desde el menú de tu cuenta también puedes abrir **Actividad**, que muestra lo que has hecho en el sistema y cuándo. Si ves algo que no reconoces, cambia tu contraseña y avisa al administrador.
 
 ![Lista de tu actividad con la operación y la fecha de cada una](./img/actividad.png "Tu actividad")

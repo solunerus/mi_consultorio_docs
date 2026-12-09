@@ -1,12 +1,13 @@
 ---
 sidebar_position: 2
-title: Empresa
+title: Registrar los datos del consultorio
+sidebar_label: Empresa
 description: Los datos y logos del consultorio que salen en los impresos.
 ---
 
-# Empresa
+# Registrar los datos del consultorio
 
-Aquí se capturan los datos de tu consultorio, que salen en los documentos que se imprimen. Para entrar, dirígete a **Empresa**, en la sección **Catálogos** del menú.
+Aquí capturas los datos de tu consultorio, que salen en los documentos que imprimes. Para entrar, dirígete a **Empresa**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** Administración y Administrador.
 
@@ -28,5 +29,5 @@ Aquí se capturan los datos de tu consultorio, que salen en los documentos que s
 Los **datos fiscales** no salen en los impresos.
 
 :::warning[Captúralos antes de imprimir]
-Mientras falten los datos del consultorio, los documentos con encabezado no se imprimen.
+Mientras falten los datos del consultorio, no puedes imprimir los documentos con encabezado.
 :::

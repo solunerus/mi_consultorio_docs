@@ -1,12 +1,13 @@
 ---
 sidebar_position: 4
-title: Calendario de la secretaria
+title: Configurar el calendario de la secretaria
+sidebar_label: Calendario de la secretaria
 description: Cómo dejar listo Easy!Appointments y conectarlo con Mi Consultorio.
 ---
 
-# Calendario de la secretaria
+# Configurar el calendario de la secretaria
 
-La secretaria puede ver las citas en **Easy!Appointments**, un sistema de calendario aparte que está conectado con Mi Consultorio. La conexión se configura **una sola vez**, siguiendo los pasos de esta página en orden.
+La secretaria puede ver las citas en **Easy!Appointments**, un sistema de calendario aparte conectado con Mi Consultorio. Configuras la conexión **una sola vez**, siguiendo los pasos de esta página en orden.
 
 **Quién puede hacerlo:** el administrador de Easy!Appointments, con ayuda de soporte para las claves.
 
@@ -16,7 +17,7 @@ No des de alta citas en Easy!Appointments, porque no llegan a Mi Consultorio.
 
 ## 1. Ajustar Easy!Appointments
 
-Primero se prepara el calendario. En Easy!Appointments, abre **Configuración**:
+Primero prepara el calendario. En Easy!Appointments, abre **Configuración**:
 
 | Dónde | Qué hacer |
 |---|---|
@@ -26,7 +27,7 @@ Primero se prepara el calendario. En Easy!Appointments, abre **Configuración**:
 
 ## 2. Conectarlo con Mi Consultorio
 
-Ahora se conectan los dos sistemas para que compartan la información.
+Ahora conecta los dos sistemas para que compartan la información. Usarás dos cosas: el **Token de API**, una clave que permite a Mi Consultorio conectarse con Easy!Appointments, y un **webhook**, el aviso automático que Easy!Appointments envía cuando cambia una cita.
 
 1. En **Integraciones**, abre **API** y copia el **Token de API** (si está vacío, escribe una clave larga y guarda). Entrégalo a soporte.
 2. En **Integraciones**, abre **Webhooks** y agrega uno. Si ya existe, edítalo.
@@ -36,7 +37,7 @@ Ahora se conectan los dos sistemas para que compartan la información.
 | **Nombre** | Mi Consultorio |
 | **URL** | `https://miconsultorio.arquoscrm.com/webhooks/easy-appointments` |
 | **Encabezado secreto** y **Token secreto** | Los que te entregue soporte. |
-| **Verificar SSL** | Activado. |
+| **Verificar SSL** | Activado, para que la conexión sea segura. |
 | Eventos | Los de citas, clientes, servicios y proveedores. |
 
 Soporte termina la conexión en Mi Consultorio. Espera su confirmación antes de continuar.
@@ -48,7 +49,7 @@ En Mi Consultorio, captura en este orden:
 1. [Precios](/catalogos/otros-catalogos#precios). Debe haber uno llamado exactamente **Consulta Estandar** (sin acento).
 2. [Doctores](/catalogos/doctores).
 
-Al guardarlos se crean solos en Easy!Appointments, así que no los des de alta allá. Si ya estaban capturados antes de conectar, ábrelos con **Editar** y guarda.
+Al guardarlos, Mi Consultorio los crea en Easy!Appointments por ti, así que no los des de alta allá. Si ya estaban capturados antes de conectar, ábrelos con **Editar** y guarda.
 
 ## 4. Crear la cuenta de la secretaria
 

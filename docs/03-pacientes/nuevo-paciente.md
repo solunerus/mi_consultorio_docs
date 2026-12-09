@@ -6,7 +6,7 @@ description: Abrir el expediente de un paciente nuevo.
 
 # Registrar un paciente
 
-Para agendarle una cita o atenderlo, el paciente debe estar registrado. Al registrarlo se abre su expediente, y esto se hace una sola vez.
+Para agendarle una cita o atenderlo, primero registra al paciente. Al hacerlo, el sistema abre su expediente, y lo haces una sola vez.
 
 **Quién puede hacerlo:** Médico, Recepción y Administrador.
 
@@ -15,7 +15,7 @@ Para agendarle una cita o atenderlo, el paciente debe estar registrado. Al regis
    - **Nombre**, **Sexo** y **Fecha de nacimiento**;
    - **Dirección**, **Colonia**, **Ciudad** y **CP**;
    - **Nombre del padre** y **Nombre de la madre**.
-3. Haz clic en **Guardar**. Se abre el resumen del paciente, listo para trabajar con él.
+3. Haz clic en **Guardar**. El sistema abre el resumen del paciente, listo para trabajar con él.
 
 ![Formulario de nuevo paciente: datos personales, contacto y datos familiares](./img/nuevo.png "Primera parte del formulario")
 

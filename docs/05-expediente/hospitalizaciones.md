@@ -1,12 +1,13 @@
 ---
 sidebar_position: 2
-title: Hospitalizaciones
+title: Llevar el registro de hospitalizaciones
+sidebar_label: Hospitalizaciones
 description: Registrar y consultar los ingresos de un paciente al hospital.
 ---
 
-# Hospitalizaciones
+# Llevar el registro de hospitalizaciones
 
-Aquí queda anotado, como parte del expediente, cada ingreso del paciente a un hospital. Para entrar, haz clic en **Hospitalizaciones** en el resumen del paciente.
+Aquí anotas, como parte del expediente, cada ingreso del paciente a un hospital. Para entrar, haz clic en **Hospitalizaciones** en el resumen del paciente.
 
 **Quién puede hacerlo:** Médico, Enfermería y Administrador. El perfil Consulta puede verlas.
 
@@ -23,5 +24,9 @@ En el historial, **Ver más** muestra el detalle de cada ingreso.
 ![Formulario de nueva hospitalización](./img/hospitalizacion-nueva.png "Nueva hospitalización")
 
 Para corregir o borrar un ingreso, abre **Ver más** y usa **Editar** o **Eliminar**.
+
+:::warning[Eliminar no se puede deshacer]
+Al eliminar un ingreso, lo borras del expediente para siempre.
+:::
 
 Si el hospital que buscas no está en la lista, agrégalo primero en [Hospitales](/catalogos/otros-catalogos#hospitales).

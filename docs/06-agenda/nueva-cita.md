@@ -1,16 +1,17 @@
 ---
 sidebar_position: 2
-title: Nueva cita
+title: Agendar una cita
+sidebar_label: Nueva cita
 description: Agendar una cita directa, con día y hora.
 ---
 
-# Nueva cita
+# Agendar una cita
 
-Es una cita directa, con día y hora, como la que pide un paciente por teléfono o en recepción. Antes de empezar, el paciente debe estar [registrado](/pacientes/nuevo-paciente) y activo.
+Es una cita directa, con día y hora, como la que pide un paciente por teléfono o en recepción. Antes de empezar, [registra al paciente](/pacientes/nuevo-paciente) y comprueba que esté activo.
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador.
 
-## Pasos
+## Agendar la cita
 
 1. En la Agenda, haz clic en **Nueva cita**.
 2. Escribe el nombre del paciente y escógelo de la lista que aparece.
@@ -47,4 +48,4 @@ En ese caso, al hacer clic en **Agendar**, aparece un aviso con el motivo:
 | *El paciente ya tiene otra cita a esa hora* | Escoge otra hora. |
 | *El paciente está inactivo* | Pide que [lo activen](/pacientes/editar-e-inactivar#activar-de-nuevo). |
 
-Una cita nueva no se puede encimar sobre otra. Si es una urgencia, agéndala en una hora libre y después muévela como [sobrecupo](./cambiar-o-cancelar-una-cita#sobrecupo), que solo pueden hacer Administración y Administrador.
+No puedes encimar una cita nueva sobre otra. Si es una urgencia, agéndala en una hora libre y después cámbiala a la hora ocupada como [sobrecupo](./cambiar-o-cancelar-una-cita#agendar-un-sobrecupo), algo que solo hacen Administración y Administrador.

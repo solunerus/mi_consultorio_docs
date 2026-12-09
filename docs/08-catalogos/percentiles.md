@@ -1,12 +1,13 @@
 ---
 sidebar_position: 7
-title: Percentiles
+title: Capturar los percentiles
+sidebar_label: Percentiles
 description: Las tablas de referencia de la gráfica de medidas.
 ---
 
-# Percentiles
+# Capturar los percentiles
 
-Son tablas de referencia de peso, talla y perímetro cefálico por edad y sexo. Con ellas, la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal y permite comparar el crecimiento del paciente. Para entrar, dirígete a **Percentiles**, en la sección **Catálogos** del menú.
+Los percentiles son tablas de referencia de peso, talla y perímetro cefálico por edad y sexo, y sirven para comparar a un niño con los de su misma edad. Con ellas, la [gráfica de medidas](/pacientes/resumen-del-paciente) muestra el rango normal y permite comparar el crecimiento del paciente. Para entrar, dirígete a **Percentiles**, en la sección **Catálogos** del menú.
 
 **Quién puede hacerlo:** el Administrador captura; Médico y Consulta ven.
 

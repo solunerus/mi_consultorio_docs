@@ -10,7 +10,7 @@ En la Agenda se dan las citas y se lleva el día del consultorio: quién viene, 
 
 **Quién puede hacerlo:** Recepción, Administración y Administrador.
 
-Está organizada en tres pestañas, cada una para un momento distinto:
+La Agenda tiene tres pestañas, cada una para un momento distinto:
 
 ![Encabezado de la Agenda con el botón Nueva cita y las pestañas Por confirmar, Hoy y Semana](./img/pestanas.png "Pestañas de la Agenda")
 
@@ -22,7 +22,7 @@ Está organizada en tres pestañas, cada una para un momento distinto:
 
 Además, el botón **Nueva cita** agenda [una cita directa](./nueva-cita), por ejemplo cuando el paciente llama.
 
-## Estados de una cita
+## Conocer los estados de una cita
 
 Cada cita tiene un estado que indica en qué punto va:
 

@@ -56,7 +56,7 @@ const sidebars = {
       seccion(
         'Pacientes',
         '/pacientes',
-        'Buscar, registrar y consultar a un paciente. Desde su resumen se hace todo lo suyo.',
+        'Buscar, registrar y consultar a un paciente. Desde su resumen haces todo lo suyo.',
         carpetas('03-pacientes'),
       ),
       seccion(
@@ -90,8 +90,8 @@ const sidebars = {
     ]),
     grupo(
       'Consulta rápida',
-      ['impresos/imprimir-documentos', 'ayuda/solucion-de-problemas', 'ayuda/glosario'],
-      portadilla('Consulta rápida', '/ayuda', 'Los documentos que se imprimen, qué hacer ante un problema y las palabras del sistema.'),
+      ['impresos/imprimir-documentos', 'ayuda/solucion-de-problemas'],
+      portadilla('Consulta rápida', '/ayuda', 'Los documentos que se imprimen y qué hacer ante un problema.'),
     ),
   ],
 };

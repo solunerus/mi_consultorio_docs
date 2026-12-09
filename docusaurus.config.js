@@ -138,8 +138,7 @@ const config = {
           {
             title: 'Ayuda',
             items: [
-              {label: 'Solución de problemas', to: '/ayuda/solucion-de-problemas'},
-              {label: 'Glosario', to: '/ayuda/glosario'},
+              {label: 'Solución de problemas', to: '/ayuda/solucion-de-problemas'}
             ],
           },
           {

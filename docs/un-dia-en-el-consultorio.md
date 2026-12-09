@@ -1,15 +1,16 @@
 ---
-title: Un día en el consultorio
+title: Conocer un día en el consultorio
+sidebar_label: Un día en el consultorio
 description: El recorrido de una visita, desde la cita hasta el cobro, y quién hace cada cosa.
 ---
 
-# Un día en el consultorio
+# Conocer un día en el consultorio
 
-Aquí puedes ver cómo se usa el sistema en una visita normal, de principio a fin: quién interviene y qué hace en cada momento. Si quieres conocer un paso a detalle, puedes dar clic en su enlace.
+Aquí ves cómo se usa el sistema en una visita normal, de principio a fin: quién interviene y qué hace en cada momento. Para conocer un paso a detalle, haz clic en su enlace.
 
-## El recorrido de una visita
+## Seguir el recorrido de una visita
 
-| Paso | Quién | Qué se hace |
+| Paso | Quién | Qué hace |
 |---|---|---|
 | 1. La cita | Recepción | Si el paciente es nuevo, [lo registra](/pacientes/nuevo-paciente); después le da una [cita](/agenda/nueva-cita). |
 | 2. El día de la cita | Recepción | Revisa las [citas de hoy](/agenda/citas-de-hoy) para saber a quién esperar. |
@@ -20,13 +21,13 @@ Aquí puedes ver cómo se usa el sistema en una visita normal, de principio a fi
 
 ## Si algo cambia
 
-No todas las visitas salen como se planearon. Esto es lo que puedes hacer en cada caso:
+A veces una visita no sale como esperabas. Esto es lo que puedes hacer en cada caso:
 
 - Si el paciente no vino, [marca que no asistió](/agenda/paciente-llega-y-pasa-a-consulta#marcar-no-asistió).
 - Si pide otra hora o ya no va a venir, [cambia o cancela la cita](/agenda/cambiar-o-cancelar-una-cita).
 - Si un doctor aparece ocupado sin estar atendiendo a nadie, [libéralo](/agenda/paciente-llega-y-pasa-a-consulta#liberar-al-doctor).
 
-## Según tu puesto
+## Empezar según tu puesto
 
 No necesitas leer todo el manual de una vez. Empieza por las páginas de tu trabajo:
 

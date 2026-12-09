@@ -1,10 +1,11 @@
 ---
 sidebar_position: 1
-title: Usuarios
+title: Administrar los usuarios
+sidebar_label: Usuarios
 description: Crear las cuentas del personal, darles perfil e inactivarlas.
 ---
 
-# Usuarios
+# Administrar los usuarios
 
 Cada persona que usa el sistema necesita su propia cuenta. Así cada quien ve lo que le corresponde y queda registro de lo que hace. Para entrar, dirígete a **Usuarios**, en la sección **Administración** del menú.
 
@@ -23,7 +24,7 @@ Cada persona que usa el sistema necesita su propia cuenta. Así cada quien ve lo
 
 ## Dar acceso a quien se registró
 
-Las cuentas que se crean desde la pantalla de entrada quedan como **Cliente**, sin permisos. Para que esa persona pueda trabajar, usa **Editar** y escoge su **Perfil**.
+Cuando alguien crea una cuenta desde la pantalla de entrada, queda como **Cliente**, sin permisos. Para que esa persona pueda trabajar, usa **Editar** y escoge su **Perfil**.
 
 ## Inactivar una cuenta
 
@@ -31,4 +32,4 @@ Cuando alguien ya no deba usar el sistema, usa **Inactivar** y confirma con **S�
 
 ![Confirmación para inactivar una cuenta](./img/usuario-inactivar.png "Confirmación")
 
-No puedes inactivar tu propia cuenta, y la del Administrador está protegida.
+No puedes inactivar tu propia cuenta ni la del Administrador, porque el sistema las protege.

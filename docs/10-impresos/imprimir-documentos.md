@@ -7,7 +7,7 @@ description: Qué se puede imprimir y desde dónde.
 
 # Imprimir documentos
 
-Los documentos del consultorio se abren en PDF, en una pestaña nueva, listos para imprimir. Esta tabla indica desde dónde se pide cada uno:
+Mi Consultorio abre cada documento en PDF, en una pestaña nueva, listo para imprimir. Esta tabla indica desde dónde lo pides:
 
 | Documento | Dónde se pide |
 |---|---|

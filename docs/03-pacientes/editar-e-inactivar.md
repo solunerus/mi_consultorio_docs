@@ -28,7 +28,7 @@ Los datos de un paciente cambian con el tiempo y algunos dejan de acudir. Así m
 
 ## Inactivar
 
-Un paciente que ya no se atiende no se borra: se inactiva. Así deja de usarse en el trabajo diario, pero conserva todo su historial.
+Cuando un paciente ya no acude, no lo borres: inactívalo. Así deja de usarse en el trabajo diario, pero conserva todo su historial.
 
 **Quién puede hacerlo:** Administración y Administrador.
 
@@ -37,12 +37,12 @@ Un paciente que ya no se atiende no se borra: se inactiva. Así deja de usarse e
 
 ![Confirmación para inactivar a un paciente](./img/inactivar-confirmar.png "Confirmación")
 
-:::warning[Sus citas pendientes se cancelan]
-Además, mientras esté inactivo no se le pueden registrar consultas ni citas.
+:::warning[El sistema cancela sus citas pendientes]
+Además, mientras esté inactivo no puedes registrarle consultas ni citas.
 :::
 
 ## Activar de nuevo
 
-Si el paciente regresa, no hace falta registrarlo otra vez: en la lista, haz clic en **Activar**. Las citas que se cancelaron y aún no pasan se recuperan; si su hora ya está ocupada, quedan **por confirmar**.
+Si el paciente regresa, no hace falta registrarlo otra vez: en la lista, haz clic en **Activar**. El sistema recupera las citas que se cancelaron y aún no pasan; si su hora ya está ocupada, quedan **por confirmar**.
 
 ![Renglón de un paciente inactivo con el botón Activar](./img/activar.png "Activar a un paciente inactivo")

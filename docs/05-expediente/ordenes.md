@@ -1,12 +1,13 @@
 ---
 sidebar_position: 3
-title: Órdenes de estudios
+title: Crear órdenes de estudios
+sidebar_label: Órdenes de estudios
 description: Pedir estudios de rayos X o laboratorio e imprimir la orden.
 ---
 
-# Órdenes de estudios
+# Crear órdenes de estudios
 
-Cuando el paciente necesita estudios de rayos X o de laboratorio, aquí se crea la orden que presentará para realizárselos. Para entrar, haz clic en **Órdenes** en el resumen del paciente.
+Cuando el paciente necesita estudios de rayos X o de laboratorio, aquí creas la orden que presentará para realizárselos. Para entrar, haz clic en **Órdenes** en el resumen del paciente.
 
 **Quién puede hacerlo:** Médico y Administrador. El perfil Consulta puede ver e imprimir.
 
@@ -25,4 +26,4 @@ Las órdenes guardadas quedan en una lista. Abre **Ver más** en la que necesite
 
 ![Orden de laboratorio desplegada con los botones Imprimir y Editar](./img/ordenes.png "Detalle de una orden")
 
-¿Falta un laboratorio o un estudio en las opciones? Se agregan en [Médicos externos](/catalogos/otros-catalogos#médicos-externos) y [Análisis](/catalogos/otros-catalogos#análisis).
+¿Falta un laboratorio o un estudio en las opciones? Agrega el laboratorio en [Médicos externos](/catalogos/otros-catalogos#médicos-externos) y el estudio en [Análisis](/catalogos/otros-catalogos#análisis).
