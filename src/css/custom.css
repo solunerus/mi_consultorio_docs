@@ -117,10 +117,12 @@
 }
 
 /*
- * Menú lateral: tres niveles que se distinguen a simple vista.
- * 1. Grupo (Empezar, Trabajo diario…): en mayúsculas, grande y en naranja.
- * 2. Sección o página suelta (Pacientes, Caja…): tamaño normal y en negrita.
- * 3. Página dentro de una sección: más pequeña y suave, junto a una línea que la agrupa.
+ * Menú lateral: cuatro niveles que se distinguen a simple vista.
+ * 1. Grupo (Empezar, Menú del sistema): en mayúsculas, grande y en naranja.
+ * 2. Sección o página suelta (Primeros pasos, Operación, Catálogos…): tamaño normal y en negrita.
+ * 3. Subsección o página suelta dentro de una sección (Pacientes, Caja…): un poco más pequeña, en seminegrita.
+ *    También las páginas de una sección de dos niveles (Catálogos, Administración), que se ven más suaves.
+ * 4. Página dentro de una subsección: la más pequeña y suave, junto a una línea que la agrupa.
  */
 .menu-grupo:not(:first-child) {
   margin-top: 0.9rem;
@@ -165,5 +167,32 @@
 }
 
 .theme-doc-sidebar-item-link-level-3 > .menu__link:not(.menu__link--active) {
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Subsecciones (Pacientes, Agenda…) y páginas sueltas de Operación (Impresos, Caja…): se ven como peers. */
+.theme-doc-sidebar-item-category-level-3 > .menu__list-item-collapsible > .menu__link,
+.menu-subseccion > .menu__link {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.theme-doc-sidebar-item-category-level-3 > .menu__list-item-collapsible > .menu__link:not(.menu__link--active),
+.menu-subseccion > .menu__link:not(.menu__link--active) {
+  color: var(--ifm-color-emphasis-800);
+}
+
+.theme-doc-sidebar-item-category-level-3 > .menu__list {
+  margin-left: 0.75rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--ifm-color-emphasis-300);
+}
+
+.theme-doc-sidebar-item-link-level-4 > .menu__link {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.theme-doc-sidebar-item-link-level-4 > .menu__link:not(.menu__link--active) {
   color: var(--ifm-color-emphasis-700);
 }

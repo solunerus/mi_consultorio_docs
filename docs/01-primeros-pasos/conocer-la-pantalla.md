@@ -20,7 +20,7 @@ El menú agrupa las opciones así:
 |---|---|
 | **Dashboard** | El [tablero de inicio](/inicio/tablero), con el resumen del día. |
 | **Operación** | El trabajo diario: [Agenda](/agenda), [Caja](/caja), [Pacientes](/pacientes) y [Visitas representantes](/visitas-de-representantes). |
-| **Consultas** | La [Bitácora](/administracion/bitacora), donde se revisa quién hizo cada cosa. |
+| **Consultas** | La [Bitácora](/consultas/bitacora), donde se revisa quién hizo cada cosa. |
 | **Catálogos** | Las [listas del sistema](/catalogos): doctores, medicamentos, precios y más. |
 | **Administración** | Las cuentas del personal ([usuarios](/administracion/usuarios)) y sus [perfiles](/administracion/perfiles). |
 

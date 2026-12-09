@@ -18,7 +18,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 **Mi Consultorio** reúne en un mismo lugar el trabajo diario del consultorio: los expedientes de los pacientes, las consultas y recetas, la agenda de citas, los cobros y los impresos. Puedes usarlo desde cualquier dispositivo.
 
-¿Es tu primera vez? Para ver cómo se usa el sistema en la práctica, comienza por [Un día en el consultorio](/un-dia-en-el-consultorio): recorre la visita de un paciente de principio a fin y muestra quién hace cada cosa. Puedes volver a esa página siempre que la necesites como referencia.
+¿Es tu primera vez? Para ver cómo se usa el sistema en la práctica, comienza por [Guía práctica de la jornada](/guia-practica-de-la-jornada): recorre con un ejemplo la visita de un paciente, de principio a fin, y muestra quién hace cada cosa. Puedes volver a esa página siempre que la necesites como referencia.
 
 ## ¿Qué quieres hacer?
 

@@ -52,14 +52,14 @@ const Tecnologias = [
   },
   {
     titulo: 'Pantallas que se actualizan solas',
-    imagen: '/img/inicio/icono_phoenix_framework.svg',
+    imagen: '/img/inicio/icono_phoenix.png',
     alt: 'Logotipo de Phoenix LiveView',
     descripcion:
       'Phoenix LiveView actualiza lo que ves en pantalla sin recargar la página, para que trabajes de forma fluida.',
   },
   {
     titulo: 'Información guardada en PostgreSQL',
-    imagen: '/img/inicio/icono_postgresql.png',
+    imagen: '/img/inicio/icono_postgres.png',
     alt: 'Logotipo de PostgreSQL',
     descripcion:
       'PostgreSQL es una base de datos abierta y muy usada. Ahí se guardan los pacientes, las consultas y las citas del consultorio.',

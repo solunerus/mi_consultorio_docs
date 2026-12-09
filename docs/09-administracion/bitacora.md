@@ -3,6 +3,7 @@ sidebar_position: 3
 title: Consultar la bitácora
 sidebar_label: Bitácora
 description: Consultar quién hizo qué y cuándo.
+slug: /consultas/bitacora
 ---
 
 # Consultar la bitácora
