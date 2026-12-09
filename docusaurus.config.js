@@ -17,12 +17,12 @@ const config = {
   },
 
   // Cambia la dirección cuando se publique el manual.
-  url: 'https://manual.example.com',
+  url: 'https://docs_miconsultorio.arquoscrm.com',
   baseUrl: '/',
 
   // Empresa que desarrolló el sistema; se cita en el encabezado y en el pie.
   organizationName: 'solunerus',
-  projectName: 'manual_usuario_mi_consultorio',
+  projectName: 'mi_consultorio_docs',
 
   onBrokenLinks: 'throw',
 
