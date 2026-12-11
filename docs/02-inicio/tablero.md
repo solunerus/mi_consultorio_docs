@@ -23,8 +23,8 @@ En la parte superior encuentras lo necesario para empezar a trabajar.
   - **Último paciente:** te regresa al último que atendiste.
   - **Nueva cita:** agenda una cita.
 - **Para atender:** aparece solo cuando hay pendientes, como citas por confirmar o pacientes que esperan. Al hacer clic en un aviso, el sistema te lleva a donde se resuelve.
-- **Agenda de hoy:** muestra cuántas citas ya se atendieron y las que vienen **Hoy**, **Mañana** y **Pasado**.
-- **Doctores ahora:** indica quién está **Disponible** y quién **En consulta**. Con una cuenta de doctor no aparece.
+- **Agenda de hoy:** muestra cuántas citas ya se atendieron, cuál es la **Siguiente** (la próxima cita agendada del día) y las que vienen **Hoy**, **Mañana** y **Pasado**.
+- **Doctores ahora:** indica quién está **Disponible** y quién **En consulta**. Con la lista de arriba puedes ver solo **Disponibles** o solo los que están **En consulta**. Si hay más de cuatro doctores, también puedes buscar por nombre y escoger cuántos ver con **Mostrar**. Con una cuenta de doctor no aparece.
 
 ## Si eres doctor
 

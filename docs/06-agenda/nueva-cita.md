@@ -14,15 +14,25 @@ Es una cita directa, con día y hora, como la que pide un paciente por teléfono
 ## Agendar la cita
 
 1. En la Agenda, haz clic en **Nueva cita**.
-2. Escribe el nombre del paciente y escógelo de la lista que aparece.
+2. En la tabla **Escoge al paciente**, haz clic en **Escoger** en el renglón de la persona.
 
-![Búsqueda del paciente para una cita nueva](./img/nueva-cita-paciente.png "Escoge al paciente")
+![Tabla de pacientes para escoger, con buscador, edad, próxima cita y el botón Escoger](./img/nueva-cita-paciente.png "Escoge al paciente")
 
 3. Escoge el **Doctor**, el **día** y la **hora**.
 4. Si hace falta, escribe una **Nota**.
 5. Haz clic en **Agendar**.
 
 ![Formulario de nueva cita con doctor, día y hora](./img/nueva-cita.png "Nueva cita")
+
+## Encontrar al paciente
+
+Al abrir la pantalla ya ves a los pacientes activos, de ocho en ocho, con su edad y la fecha de su próxima cita (o *Sin cita*). Para ir a otra página, usa los números de abajo.
+
+Si la lista es larga, escribe en **Buscar por nombre**. El buscador encuentra el nombre aunque escribas las palabras en otro orden, con mayúsculas o minúsculas y sin acentos. Por ejemplo, *morales camila* encuentra a Camila Morales.
+
+![Buscador con las palabras morales camila y el paciente que encontró](./img/nueva-cita-buscar.png "El orden de las palabras no importa")
+
+Solo aparecen los pacientes activos. Si no encuentras a alguien, revisa si está [inactivo](/pacientes/editar-e-inactivar#activar-de-nuevo) o [regístralo](/pacientes/nuevo-paciente).
 
 ## Si el paciente ya tiene otra cita
 

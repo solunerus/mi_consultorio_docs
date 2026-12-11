@@ -57,7 +57,7 @@ Varias pantallas, como las de pacientes, catálogos y usuarios, muestran la info
   ![Barra de búsqueda de una lista, con Buscar, Buscar por, Avanzada y Borrar](./img/lista-buscar.png "El buscador de las listas")
 
 - **Ordenar:** haz clic en el título de una columna para ordenar la lista por ese dato.
-- **Ver más registros:** abajo, avanza con los números de página o escoge en **Mostrar** cuántos registros ver en cada una.
+- **Ver más registros:** abajo, avanza con los números de página. Cuando la lista tiene más de 10 registros, también puedes escoger en **Mostrar** cuántos ver en cada página; si tiene menos, ese selector no aparece.
 
   ![Registros encontrados, Mostrar y números de página](./img/lista-paginas.png "Al pie de la lista")
 

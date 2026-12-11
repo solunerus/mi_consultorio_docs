@@ -57,6 +57,14 @@ Las demás opciones están en el botón de los tres puntos.
 
 ## Ver qué doctores están libres
 
-Debajo de la lista aparece cada doctor como **Disponible** o **En consulta**. Si alguien lo espera, también lo indica.
+Debajo de la lista aparece la tarjeta **Doctores ahora**. Cada doctor sale como **Disponible** o **En consulta**. Si alguien lo espera, también lo indica.
 
-![Tarjeta Doctores ahora con un doctor disponible y otro en consulta](./img/doctores-ahora.png "Doctores ahora")
+![Tarjeta Doctores ahora con el filtro, un doctor disponible y otro en consulta](./img/doctores-ahora.png "Doctores ahora")
+
+Para ver solo a algunos, abre la lista que está arriba de la tarjeta y escoge **Todos**, **Disponibles**, **En consulta** o **Esperando**. Junto a cada opción, entre paréntesis, ves cuántos doctores hay.
+
+Cuando el consultorio tiene más de cuatro doctores, la tarjeta se reparte en páginas. Entonces aparecen tres ayudas más:
+
+- **Buscar doctor:** escribe parte del nombre para encontrarlo.
+- **Mostrar:** escoge cuántos doctores ver a la vez, 4, 8, 12 o 20.
+- Los números de página, para pasar a los demás doctores.

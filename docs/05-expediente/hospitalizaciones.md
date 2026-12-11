@@ -23,6 +23,8 @@ En el historial, **Ver más** muestra el detalle de cada ingreso.
 
 ![Formulario de nueva hospitalización](./img/hospitalizacion-nueva.png "Nueva hospitalización")
 
+El **Egreso** no puede ser anterior al **Ingreso**. Si lo es, el sistema no guarda y avisa *El egreso no puede ser antes del ingreso*. Si el paciente entró y salió el mismo día, las dos fechas pueden ser iguales.
+
 Para corregir o borrar un ingreso, abre **Ver más** y usa **Editar** o **Eliminar**.
 
 :::warning[Eliminar no se puede deshacer]
