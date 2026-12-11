@@ -2,7 +2,7 @@
 sidebar_position: 4
 title: Configurar el calendario de la secretaria
 sidebar_label: Calendario de la secretaria
-description: Cómo dejar listo Easy!Appointments y conectarlo con Mi Consultorio.
+description: Cómo dejar listo Easy!Appointments, conectarlo con Mi Consultorio y revisar que sigan iguales.
 ---
 
 # Configurar el calendario de la secretaria
@@ -68,6 +68,46 @@ Antes de usarlo con pacientes, comprueba que los dos sistemas se comunican:
 3. [Cancélala](/agenda/cambiar-o-cancelar-una-cita#cancelar-una-cita) en Mi Consultorio. Debe desaparecer de Easy!Appointments.
 
 Al terminar, [inactiva al paciente de prueba](/pacientes/editar-e-inactivar#inactivar).
+
+## 6. Revisar que sigan iguales
+
+Con el tiempo los dos sistemas pueden quedar distintos: un aviso que no llegó porque el servidor estuvo apagado, o un envío que falló. La pantalla **Sincronización** lo encuentra. Para entrar, dirígete a **Sincronización**, en la sección **Administración** del menú.
+
+**Quién puede hacerlo:** Administrador.
+
+Cada 5 minutos el sistema compara el calendario con Mi Consultorio: las citas desde ayer hasta seis meses adelante, y los pacientes, doctores y precios que ya están ligados. No tienes que hacer nada para que se revise; entra a esta pantalla cuando sospeches que algo no coincide, por ejemplo después de una falla de conexión.
+
+### Qué ves en la pantalla
+
+- **Estado de la revisión:** dice **Todo está igual** o cuántas cosas no coinciden. Si el calendario no respondió, dice **No se pudo revisar ahora** y se vuelve a intentar solo. Debajo aparece la **Última revisión** y, cuando la revisión arregló algo, cuántas cosas **se arreglaron en esa revisión**.
+- **Lo que no coincide:** una lista de 5 en 5, con números de página. Cada renglón dice de qué se trata y en qué es distinto.
+- **Pendientes de enviar:** las citas que todavía no llegan al calendario. Cada una dice si **se está enviando** o cuántas veces se intentó y a qué hora es el próximo intento. Se reintenta sola.
+
+![Pantalla Sincronización con el estado de la revisión, seis diferencias y dos envíos pendientes](./img/sincronizacion.png "Pantalla Sincronización (datos de ejemplo)")
+
+Así se lee cada renglón de **Lo que no coincide**:
+
+| Dice | Significa |
+|---|---|
+| **Falta en el calendario** | La cita está en Mi Consultorio y no en Easy!Appointments. |
+| **Está en el calendario y aquí no** | La cita está en Easy!Appointments y no en Mi Consultorio. |
+| **Ya no existe en el calendario** | Un paciente, doctor o precio que estaba ligado ya no está en Easy!Appointments. |
+| **Distinto en el calendario** | Está en los dos, pero no igual. La frase termina con lo que cambió, por ejemplo *hora*, *doctor* o *teléfono*. |
+
+### Revisar ahora y arreglar
+
+El botón de arriba a la derecha vuelve a revisar en el momento, sin esperar los 5 minutos. Según cómo esté configurado, dice una de dos cosas:
+
+- **Revisar ahora:** solo compara y te muestra las diferencias. Corrígelas a mano o con ayuda de soporte.
+- **Sincronizar ahora:** además arregla lo que se puede. Una cita que falta en el calendario se le envía; una cita agendada que borraron allá se cancela aquí; una cita agendada o un paciente distintos se dejan como están en el calendario. Si una cita tiene un cambio de Mi Consultorio que todavía no llega al calendario, **gana Mi Consultorio** y no se toca. Los doctores y los precios distintos no se arreglan solos: corrígelos tú. Todo lo que se arregla queda en la [bitácora](/consultas/bitacora) a nombre de *Easy!Appointments*.
+
+![Estado de la revisión con el botón Sincronizar ahora y cuatro cosas arregladas](./img/sincronizacion-corregida.png "Después de una revisión que arregla")
+
+:::note[Si dice que la revisión no está encendida]
+La pantalla muestra *La revisión automática no está encendida en este equipo*. Pídele a soporte que la encienda; es un ajuste del servidor, no de esta pantalla.
+
+![Aviso de que la revisión automática no está encendida](./img/sincronizacion-apagada.png "Revisión apagada")
+:::
 
 ## Más información
 

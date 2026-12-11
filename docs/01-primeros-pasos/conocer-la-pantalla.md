@@ -22,7 +22,7 @@ El menú agrupa las opciones así:
 | **Operación** | El trabajo diario: [Agenda](/agenda), [Caja](/caja), [Pacientes](/pacientes) y [Visitas representantes](/visitas-de-representantes). |
 | **Consultas** | La [Bitácora](/consultas/bitacora), donde se revisa quién hizo cada cosa. |
 | **Catálogos** | Las [listas del sistema](/catalogos): doctores, medicamentos, precios y más. |
-| **Administración** | Las cuentas del personal ([usuarios](/administracion/usuarios)) y sus [perfiles](/administracion/perfiles). |
+| **Administración** | Las cuentas del personal ([usuarios](/administracion/usuarios)) y sus [perfiles](/administracion/perfiles), y la [Sincronización](/administracion/calendario-de-la-secretaria#6-revisar-que-sigan-iguales) con el calendario de la secretaria. |
 
 Los números que aparecen en el menú son **pendientes**: en **Agenda** son las citas que faltan por atender o confirmar, y en **Caja**, los pagos de hoy que aún están sin cobrar.
 
