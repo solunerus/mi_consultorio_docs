@@ -1,34 +1,51 @@
 /**
  * Estilos globales del manual.
- * Los colores siguen a los de la aplicación: azul para lo que se escoge y naranja para la acción principal.
+ * Los colores son los del logo. Tema claro: azul #1F65A0 sobre #F8FAFC. Tema oscuro: cian #1CD5ED
+ * sobre #1E2229 (el azul no se lee sobre ese fondo, y el cian no se lee sobre el claro).
  */
 
 :root {
-  --ifm-color-primary: #1d4ed8;
-  --ifm-color-primary-dark: #1a46c3;
-  --ifm-color-primary-darker: #1943b8;
-  --ifm-color-primary-darkest: #143896;
-  --ifm-color-primary-light: #2f5fe6;
-  --ifm-color-primary-lighter: #3b69ea;
-  --ifm-color-primary-lightest: #6188f0;
+  --ifm-color-primary: #1F65A0;
+  --ifm-color-primary-dark: #1C5B90;
+  --ifm-color-primary-darker: #1A5688;
+  --ifm-color-primary-darkest: #164770;
+  --ifm-color-primary-light: #226FB0;
+  --ifm-color-primary-lighter: #2474B8;
+  --ifm-color-primary-lightest: #2883D0;
+  --ifm-background-color: #F8FAFC;
+  --ifm-background-surface-color: #FFFFFF;
+  --ifm-navbar-background-color: #FFFFFF;
   --ifm-font-size-base: 106%;
   --ifm-line-height-base: 1.7;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-  --manual-acento: #ff6a00;
-  --manual-grupo: #c2410c;
+  --manual-acento: #1CD5ED;
+  --manual-grupo: #1F65A0;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #7da2ff;
-  --ifm-color-primary-dark: #5b8aff;
-  --ifm-color-primary-darker: #4a7dff;
-  --ifm-color-primary-darkest: #1f5cff;
-  --ifm-color-primary-light: #9fbcff;
-  --ifm-color-primary-lighter: #b0c8ff;
-  --ifm-color-primary-lightest: #d3e0ff;
+  --ifm-color-primary: #1CD5ED;
+  --ifm-color-primary-dark: #12C6DD;
+  --ifm-color-primary-darker: #11BBD1;
+  --ifm-color-primary-darkest: #0E9AAC;
+  --ifm-color-primary-light: #35DAEF;
+  --ifm-color-primary-lighter: #41DCF0;
+  --ifm-color-primary-lightest: #66E3F3;
+  --ifm-background-color: #1E2229;
+  --ifm-background-surface-color: #272C35;
+  --ifm-navbar-background-color: #1E2229;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
-  --manual-grupo: #ff9248;
+  --manual-grupo: #69E2F2;
+}
+
+/* Pie de página: el fondo oscuro del logo en los dos temas. */
+.footer--dark {
+  --ifm-footer-background-color: #1E2229;
+  --ifm-footer-link-hover-color: #1CD5ED;
+}
+
+[data-theme='dark'] .footer--dark {
+  --ifm-footer-background-color: #171A20;
 }
 
 /* Capturas: el diseño está en src/components/Captura. */
@@ -56,7 +73,7 @@
 
 /* Tablas con encabezado marcado. */
 .markdown table thead tr {
-  background-color: var(--ifm-color-emphasis-100);
+  background-color: rgba(136, 173, 204, 0.2);
 }
 
 /* Página de bienvenida: tarjetas de acceso rápido. */
@@ -79,7 +96,7 @@
 
 .tarjetas > a:hover {
   border-color: var(--ifm-color-primary);
-  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.15);
+  box-shadow: 0 4px 14px rgba(31, 101, 160, 0.18);
   transform: translateY(-2px);
   text-decoration: none;
 }
@@ -118,7 +135,7 @@
 
 /*
  * Menú lateral: cuatro niveles que se distinguen a simple vista.
- * 1. Grupo (Empezar, Menú del sistema): en mayúsculas, grande y en naranja.
+ * 1. Grupo (Empezar, Menú del sistema): en mayúsculas, grande y en el color del logo.
  * 2. Sección o página suelta (Primeros pasos, Operación, Catálogos…): tamaño normal y en negrita.
  * 3. Subsección o página suelta dentro de una sección (Pacientes, Caja…): un poco más pequeña, en seminegrita.
  *    También las páginas de una sección de dos niveles (Catálogos, Administración), que se ven más suaves.

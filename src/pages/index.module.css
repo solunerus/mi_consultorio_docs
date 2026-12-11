@@ -1,9 +1,9 @@
-/* Portada del manual. Los colores del encabezado son fijos (azul oscuro con letra blanca)
-   para que se lean igual en el tema claro y en el oscuro. */
+/* Portada del manual. Los colores del encabezado son fijos (del oscuro al azul del logo, con letra
+   blanca) para que se lean igual en el tema claro y en el oscuro. */
 
 .heroBanner {
   padding: 4rem 0;
-  background: linear-gradient(135deg, #143896 0%, #1d4ed8 100%);
+  background: linear-gradient(135deg, #1E2229 0%, #1F65A0 100%);
   color: #fff;
 }
 
@@ -44,36 +44,40 @@
 .botonPrincipal {
   background-color: var(--manual-acento);
   border-color: var(--manual-acento);
-  color: #1a1a1a;
+  color: #1E2229;
   font-weight: 700;
 }
 
 .botonPrincipal:hover {
-  background-color: #ff8126;
-  border-color: #ff8126;
-  color: #1a1a1a;
+  background-color: #69E2F2;
+  border-color: #69E2F2;
+  color: #1E2229;
 }
 
 .botonSecundario {
   background-color: #fff;
   border-color: #fff;
-  color: #143896;
+  color: #1F65A0;
   font-weight: 700;
 }
 
 .botonSecundario:hover {
-  background-color: #e8eefc;
-  border-color: #e8eefc;
-  color: #143896;
+  background-color: #E3F1F8;
+  border-color: #E3F1F8;
+  color: #1F65A0;
 }
 
-.heroImagen img {
-  display: block;
-  width: 100%;
+.heroImagen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* La sombra sigue la forma redondeada del logo. No pongas `display` aquí: se verían los dos logos. */
+.heroLogo {
+  width: min(100%, 340px);
   height: auto;
-  border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.4));
 }
 
 /* Franja con las tecnologías del sistema y la empresa que lo desarrolló. */
@@ -81,7 +85,7 @@
   padding: 3rem 0 2.5rem;
   text-align: center;
   border-top: 1px solid var(--ifm-color-emphasis-200);
-  background-color: var(--ifm-color-emphasis-100);
+  background-color: var(--ifm-background-surface-color);
 }
 
 .desarrolloTitulo {
@@ -155,5 +159,9 @@
 
   .heroSubtitulo {
     font-size: 1.2rem;
+  }
+
+  .heroLogo {
+    width: 220px;
   }
 }

@@ -4,13 +4,18 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import ThemedImage from '@theme/ThemedImage';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 
 import styles from './index.module.css';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
-  const imagen = useBaseUrl('/img/inicio/principal_arriba.png');
+  // Una versión del logo para cada tema.
+  const logo = {
+    light: useBaseUrl('/img/inicio/logo-claro-arriba.png'),
+    dark: useBaseUrl('/img/inicio/logo-oscuro-arriba.png'),
+  };
   return (
     <header className={styles.heroBanner}>
       <div className={clsx('container', styles.heroGrid)}>
@@ -33,7 +38,7 @@ function HomepageHeader() {
           </div>
         </div>
         <div className={styles.heroImagen}>
-          <img src={imagen} alt="Consulta médica en la que se toman notas frente al paciente" />
+          <ThemedImage className={styles.heroLogo} sources={logo} alt="Logotipo de Mi Consultorio" />
         </div>
       </div>
     </header>
